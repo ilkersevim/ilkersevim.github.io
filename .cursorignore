@@ -1,0 +1,22 @@
+# Cursor indexing exclusions (Vite + React + TypeScript + pnpm).
+# Cursor already respects .gitignore; these keep tracked binaries,
+# validation screenshots, and lockfiles out of AI context. Source stays indexed.
+
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Tracked large binaries / evidence
+public/cv/*.pdf
+docs/validation/assets/
+
+# Lockfile
+pnpm-lock.yaml
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
