@@ -1,6 +1,6 @@
 # Portfolio asset provenance
 
-The CVs use the owner-supplied English PDFs dated 2026-11-26. On 2026-12-14, the public copies were updated to show the verified Işık University graduation year and omit grades.
+The English CV downloads are direct PDF exports from the updated Apple Pages source documents, verified on 2026-12-14.
 
 ## App screenshots
 
@@ -17,20 +17,20 @@ The live demo has no deep link to the social feed (`/#/social-feed-demo` falls b
 
 ## CV downloads
 
-The source filenames below identify the originals. Sizes and hashes refer to the revised public files.
+The filenames below identify the verified Apple Pages exports. Sizes and hashes refer to the public files.
 
 | Supplied file | Public download | Pages | Bytes |
 | --- | --- | --- | --- |
-| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,980,989 |
-| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,980,854 |
+| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,984,150 |
+| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,984,108 |
 
-Both CVs list Işık University (2006–2011) and Maltepe University (2012–2014). All six pages were visually checked. The education edits preserve the original layout and link destinations. The public files include the supplied professional contact details and certificate identifiers.
+Both CVs list Işık University (2006–2011) and Maltepe University (2012–2014). The summaries distinguish professional Android Java and JNI work from the personal Kotlin and Jetpack Compose demo. All six pages were visually checked, and each PDF retained its 62 link destinations.
 
 Check both download links against these SHA-256 hashes after building the site.
 
 ```text
-f446fd551b5ac18ca21e6d4d4af3e17cac22915092f22297d1706d3d82578912  public/cv/ilker-sevim-flutter.pdf
-c7192bf441d6bb12262f8433083f35660dad15ae27d70735936be5226e0fd2ef  public/cv/ilker-sevim-ios.pdf
+87dfc48d378fe27d1dc39c99eab4874d30d95c859579f4d0f1afdb502a0da880  public/cv/ilker-sevim-flutter.pdf
+e311ed4238de9cec85e5b5d43da7b1bf3e71e4f9899eaa919d9644c5e1d12f10  public/cv/ilker-sevim-ios.pdf
 ```
 
 Professional Android experience includes Java at AMVG, Java/JNI at Triodor and Kotlin platform integrations in Flutter. The Jetpack Compose demo and React projects are personal work. The site reports 1.5 years of commercial Flutter experience and 3 years of personal Flutter development separately.
