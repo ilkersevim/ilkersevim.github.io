@@ -1,73 +1,72 @@
-import type { Project } from './projects'
-
-export type ProjectId = 'flutter-bloc-app' | 'super-demo-ios' | 'super-demo-android' | 'react-website'
-export type ProjectCopy = {
-  title: string
-  blurb: string
-  evidence: [string, string, string]
-  imageAlt: string
-  imageCaption: string
-}
-export type LinkLabels = Record<
-  'demo' | 'review' | 'source' | 'mac' | 'companions' | 'case' | 'queue' |
-  'stale' | 'race' | 'offline' | 'crud' | 'deepLink' | 'run' | 'unitRun' |
-  'emulatorRun' | 'navigation' | 'qa', string
->
+import type { Locale } from '../i18n/locale'
+import type { WorkLinkKey } from '../i18n/ui/types'
+import { projectCopy } from './projectCopy'
+import { detailsEn, detailsTr, type ProjectDetails } from './projectDetails'
+import type { Project, ProjectId, ProjectLink } from './projects'
 
 const flutter = 'https://github.com/redjadet/flutter_bloc_app'
 const apple = 'https://github.com/redjadet/super_demo_ios'
 const android = 'https://github.com/redjadet/super_demo_android'
 const web = 'https://github.com/redjadet/react-web-portfolio'
-const flutterRun = '5aa04771392fccf77dd3ea7fd0f11bb4a2cb6372'
+const flutterTestCommit = 'b4314263aa134b935cec9f4a1948b89af8f01f77'
 const appleRun = '17d795f471aafae5010b5736d052b316cdedd02a'
 const androidRun = '2d09e86001c73172a6dc4a4555197d9eaff346df'
 
-type Reference = { label: keyof LinkLabels | 'store'; href: string; date?: string }
-const catalog: Record<ProjectId, {
-  tags: string[]
-  image?: { src: string; width: number; height: number }
-  links: Reference[]
-  proof: Reference[]
-}> = {
-  'flutter-bloc-app': {
-    tags: ['Flutter', 'Dart', 'BLoC / Cubit', 'iOS · Android · Web · macOS'],
-    image: { src: 'projects/flutter-counter.png', width: 294, height: 640 },
+type Reference = { label: WorkLinkKey | 'store'; href: string; date?: string }
+
+const catalog: Record<
+  ProjectId,
+  {
+    tags: string[]
+    image: { src: string; width: number; height: number }
+    demo: string | null
+    github: string
+    links: Reference[]
+    related?: Reference
+  }
+> = {
+  flutter: {
+    tags: [
+      'Flutter',
+      'Dart',
+      'BLoC / Cubit',
+      'Swift / Kotlin integration',
+      'Unit · widget · integration tests',
+    ],
+    image: { src: 'projects/flutter-social-feed.webp', width: 780, height: 1688 },
+    demo: 'https://redjadet.github.io/flutter_bloc_app/',
+    github: flutter,
     links: [
-      { label: 'demo', href: 'https://redjadet.github.io/flutter_bloc_app/' },
       { label: 'review', href: `${flutter}#reviewer-path` },
-      { label: 'store', href: 'https://play.google.com/store/apps/details?id=com.ilkersevim.blocflutter' },
-      { label: 'source', href: flutter },
-    ],
-    proof: [
-      { label: 'case', href: `${flutter}/blob/main/docs/EVIDENCE.md#1-offline-first-counter-local-persistence-and-queue-replay` },
-      { label: 'queue', href: `${flutter}/blob/${flutterRun}/apps/mobile/test/features/counter/data/background_sync_counter_flow_test.dart` },
-      { label: 'stale', href: `${flutter}/blob/${flutterRun}/apps/mobile/test/features/counter/data/offline_first_counter_repository_test.dart` },
+      { label: 'case', href: `${flutter}/blob/main/docs/case_studies/engineering/social_feed_offline_ownership.md` },
+      { label: 'delayed', href: `${flutter}/blob/${flutterTestCommit}/apps/mobile/test/features/social_feed_demo/data/offline_first_social_feed_repository_test.dart#L244` },
       { label: 'run', date: '2026-10-09', href: `${flutter}/actions/runs/37902949216/job/113729610021` },
+      { label: 'counter', href: `${flutter}/blob/main/docs/EVIDENCE.md#1-offline-first-counter-local-persistence-and-queue-replay` },
+      { label: 'store', href: 'https://play.google.com/store/apps/details?id=com.ilkersevim.blocflutter' },
     ],
+    related: { label: 'comparison', href: 'https://github.com/redjadet/iOS_Android_Flutter_Comparison' },
   },
-  'super-demo-ios': {
-    tags: ['SwiftUI', 'SwiftData', 'Swift Concurrency', 'UIKit'],
-    image: { src: 'projects/apple-feed.png', width: 1206, height: 2622 },
+  apple: {
+    tags: ['SwiftUI', 'SwiftData', 'Swift Concurrency', 'UIKit', 'macOS · watchOS · tvOS demos'],
+    image: { src: 'projects/apple-feed.webp', width: 640, height: 1391 },
+    demo: null,
+    github: apple,
     links: [
       { label: 'review', href: `${apple}/blob/main/docs/portfolio.md#3-minute-path` },
-      { label: 'mac', href: `${apple}/blob/main/docs/macos-demo.md` },
-      { label: 'companions', href: `${apple}/blob/main/docs/watch-tv-demo.md` },
-      { label: 'source', href: apple },
-    ],
-    proof: [
       { label: 'case', href: `${apple}/blob/main/docs/EVIDENCE.md#lead-case-preserve-the-latest-bookmark-intent` },
       { label: 'race', href: `${apple}/blob/${appleRun}/superDemoAppTests/Features/Feed/OutboxSyncEngineTests.swift#L214-L231` },
       { label: 'run', date: '2026-10-08', href: `${apple}/actions/runs/37828018857/job/113485831800` },
+      { label: 'mac', href: `${apple}/blob/main/docs/macos-demo.md` },
+      { label: 'companions', href: `${apple}/blob/main/docs/watch-tv-demo.md` },
     ],
   },
-  'super-demo-android': {
+  android: {
     tags: ['Kotlin', 'Jetpack Compose', 'Coroutines / Flow', 'Room', 'Hilt', 'Retrofit'],
-    image: { src: 'projects/android-feed.png', width: 1080, height: 2400 },
+    image: { src: 'projects/android-feed.webp', width: 640, height: 1422 },
+    demo: null,
+    github: android,
     links: [
       { label: 'review', href: `${android}/blob/main/docs/portfolio.md#3-minute-path` },
-      { label: 'source', href: android },
-    ],
-    proof: [
       { label: 'case', href: `${android}/blob/main/docs/EVIDENCE.md#lead-case-preserve-bookmark-toggles-during-refresh` },
       { label: 'race', href: `${android}/blob/${androidRun}/app/src/test/java/com/redjadet/superdemo/features/feed/CachingFeedRepositoryTest.kt` },
       { label: 'offline', href: `${android}/blob/${androidRun}/app/src/androidTest/java/com/redjadet/superdemo/OfflineFeedInstrumentationTest.kt` },
@@ -77,28 +76,55 @@ const catalog: Record<ProjectId, {
       { label: 'emulatorRun', date: '2026-10-20', href: `${android}/actions/runs/39417272616` },
     ],
   },
-  'react-website': {
+  react: {
     tags: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
-    links: [{ label: 'source', href: web }],
-    proof: [
+    image: { src: 'projects/react-site.webp', width: 640, height: 1385 },
+    demo: null,
+    github: web,
+    links: [
       { label: 'navigation', href: `${web}/blob/main/src/hooks/useActiveSection.test.tsx` },
       { label: 'qa', href: `${web}/blob/main/docs/validation/2026-10-20-browser-zoom.md` },
     ],
   },
 }
 
-export function buildProjects(copy: Record<ProjectId, ProjectCopy>, labels: LinkLabels): Project[] {
-  return (Object.keys(catalog) as ProjectId[]).map((id) => {
-    const { image, tags, links, proof } = catalog[id]
-    const { imageAlt, imageCaption, ...text } = copy[id]
-    const localize = (reference: Reference) => ({
-      href: reference.href,
-      label: (reference.label === 'store' ? 'Google Play' : labels[reference.label]) +
-        (reference.date ? ` · ${reference.date}` : ''),
-    })
+const order: ProjectId[] = ['flutter', 'apple', 'android', 'react']
+
+function detailsFor(locale: Locale, id: ProjectId): {
+  details: ProjectDetails
+  lang: Locale
+} {
+  if (locale === 'tr') return { details: detailsTr[id], lang: 'tr' }
+  return { details: detailsEn[id], lang: 'en' }
+}
+
+export function buildProjects(
+  locale: Locale,
+  labels: Record<WorkLinkKey, string>,
+): Project[] {
+  const localize = (reference: Reference): ProjectLink => ({
+    href: reference.href,
+    label:
+      (reference.label === 'store' ? 'Google Play' : labels[reference.label]) +
+      (reference.date ? ` · ${reference.date}` : ''),
+  })
+
+  return order.map((id) => {
+    const entry = catalog[id]
+    const copy = projectCopy[locale][id]
+    const { details, lang } = detailsFor(locale, id)
     return {
-      id, ...text, tags, links: links.map(localize), proof: proof.map(localize),
-      ...(image ? { image: { ...image, alt: imageAlt, caption: imageCaption } } : {}),
+      id,
+      title: copy.title,
+      summary: copy.summary,
+      tags: entry.tags,
+      demoPath: copy.demoPath,
+      image: { ...entry.image, alt: copy.imageAlt },
+      actions: { demo: entry.demo, github: entry.github },
+      details,
+      detailsLang: lang,
+      links: entry.links.map(localize),
+      related: entry.related ? localize(entry.related) : null,
     }
   })
 }

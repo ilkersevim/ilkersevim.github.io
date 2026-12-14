@@ -1,11 +1,27 @@
+import { useEffect, useRef, useState } from 'react'
 import styles from './Contact.module.css'
 import { profile } from '../content/profile'
+import { CvLinks } from './CvLinks'
 import { ExternalLink } from './ExternalLink'
 import { useLocale } from '../i18n/useLocale'
 
 export function Contact() {
   const { t } = useLocale()
-  const noteLines = t.contact.note.split('\n')
+  const [copied, setCopied] = useState(false)
+  const resetTimer = useRef<number | undefined>(undefined)
+
+  useEffect(() => () => window.clearTimeout(resetTimer.current), [])
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(profile.email)
+    } catch {
+      return
+    }
+    setCopied(true)
+    window.clearTimeout(resetTimer.current)
+    resetTimer.current = window.setTimeout(() => setCopied(false), 2500)
+  }
 
   return (
     <section
@@ -16,16 +32,9 @@ export function Contact() {
       <div className={['shell', styles.layout].join(' ')}>
         <div>
           <h2 id="contact-title" className={styles.title}>
-            {t.contact.title}
+            {t.profile.contactTitle}
           </h2>
-          <p className={styles.note}>
-            {noteLines.map((line, index) => (
-              <span key={line}>
-                {index > 0 ? <br /> : null}
-                {line}
-              </span>
-            ))}
-          </p>
+          <p className={styles.note}>{t.profile.contactNote}</p>
           <div className={styles.actions}>
             <a
               className={['btn', styles.emailButton].join(' ')}
@@ -33,6 +42,15 @@ export function Contact() {
             >
               {t.contact.emailMe}
             </a>
+            <button
+              type="button"
+              className={['btn', styles.copyButton].join(' ')}
+              onClick={copyEmail}
+            >
+              {t.contact.copyEmail}
+            </button>
+          </div>
+          <div className={styles.social}>
             <ExternalLink href={profile.links.linkedin} label="LinkedIn">
               LinkedIn
             </ExternalLink>
@@ -40,17 +58,14 @@ export function Contact() {
               GitHub
             </ExternalLink>
           </div>
-          <a className={styles.email} href={'mailto:' + profile.email}>
-            {profile.email}
-          </a>
-          <div className={styles.downloads}>
-            <a href={import.meta.env.BASE_URL + 'cv/ilker-sevim-flutter.pdf'} download>
-              {t.contact.flutterCv}
-            </a>
-            <a href={import.meta.env.BASE_URL + 'cv/ilker-sevim-ios.pdf'} download>
-              {t.contact.iosCv}
-            </a>
-          </div>
+          <p className={styles.email}>
+            <a href={'mailto:' + profile.email}>{profile.email}</a>
+            <span className={styles.status} role="status">
+              {copied ? t.contact.copied : ''}
+            </span>
+          </p>
+          <h3 className={styles.cvHeading}>{t.contact.cvHeading}</h3>
+          <CvLinks variant="contact" />
         </div>
         <p className={styles.invitation}>{t.contact.invitation}</p>
       </div>

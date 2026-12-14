@@ -1,6 +1,8 @@
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
+import { Experience } from './components/Experience'
 import { Projects } from './components/Projects'
+import { Packages } from './components/Packages'
 import { Skills } from './components/Skills'
 import { About } from './components/About'
 import { Contact } from './components/Contact'
@@ -19,7 +21,9 @@ export default function App() {
         <Header />
         <main id="main" tabIndex={-1}>
           <Hero />
+          <Experience />
           <Projects />
+          <Packages />
           <Skills />
           <About />
           <Contact />

@@ -1,7 +1,70 @@
 import styles from './Projects.module.css'
-import { ExternalLink } from './ExternalLink'
-import { Arrow } from './Arrow'
+import type { Project } from '../content/projects'
 import { useLocale } from '../i18n/useLocale'
+import { Arrow } from './Arrow'
+import { ExternalLink } from './ExternalLink'
+import { ScreenshotButton } from './ScreenshotButton'
+
+function TechnicalDetails({ project }: { project: Project }) {
+  const { t, locale } = useLocale()
+  const { work } = t
+  const sections = [
+    [work.problem, project.details.problem],
+    [work.decision, project.details.decision],
+    [work.implementation, project.details.implementation],
+    [work.regression, project.details.regression],
+    [work.verification, project.details.verification],
+  ] as const
+  const untranslated = project.detailsLang !== locale
+
+  return (
+    <details className={styles.details}>
+      <summary className={styles.summary}>{work.technicalDetails}</summary>
+      <div className={styles.detailsBody}>
+        {untranslated && work.detailsNote ? (
+          <p className={styles.note}>{work.detailsNote}</p>
+        ) : null}
+        {sections.map(([heading, body]) => (
+          <section key={heading} className={styles.detail}>
+            <h4>{heading}</h4>
+            <p
+              lang={untranslated ? project.detailsLang : undefined}
+              dir={untranslated ? 'ltr' : undefined}
+            >
+              {body}
+            </p>
+          </section>
+        ))}
+        <ul className={styles.links}>
+          {project.links.map((link) => (
+            <li key={link.href}>
+              <ExternalLink
+                href={link.href}
+                className="text-link"
+                label={t.a11y.projectLink(project.title, link.label)}
+              >
+                {link.label}
+                <Arrow />
+              </ExternalLink>
+            </li>
+          ))}
+          {project.related ? (
+            <li>
+              <ExternalLink
+                href={project.related.href}
+                className="text-link"
+                label={t.a11y.projectLink(project.title, project.related.label)}
+              >
+                {work.related}: {project.related.label}
+                <Arrow />
+              </ExternalLink>
+            </li>
+          ) : null}
+        </ul>
+      </div>
+    </details>
+  )
+}
 
 export function Projects() {
   const { t } = useLocale()
@@ -13,79 +76,48 @@ export function Projects() {
           {t.work.title}
         </h2>
         <p className="section__lead">{t.work.lead}</p>
-        <ol className={styles.projects}>
-          {t.projects.map((project, index) => (
+        <ul className={styles.projects}>
+          {t.projects.map((project) => (
             <li key={project.id} className={styles.project}>
-              <span className={styles.index} aria-hidden="true">
-                {String(index + 1).padStart(2, '0')}
-              </span>
-              <div className={styles.copy}>
-                <h3>{project.title}</h3>
-                <p className={styles.description}>{project.blurb}</p>
-                <p className={styles.tags}>{project.tags.join(' · ')}</p>
-                <div className={styles.links}>
-                  {project.links.map((link) => (
-                    <ExternalLink
-                      key={link.href}
-                      href={link.href}
-                      className="text-link"
-                      label={t.a11y.projectLink(project.title, link.label)}
-                    >
-                      {link.label}
-                      <Arrow />
-                    </ExternalLink>
-                  ))}
-                </div>
-                {project.image && (
-                  <figure className={styles.preview}>
-                    <img
-                      src={import.meta.env.BASE_URL + project.image.src}
-                      width={project.image.width}
-                      height={project.image.height}
-                      alt={project.image.alt}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <figcaption>{project.image.caption}</figcaption>
-                  </figure>
-                )}
-              </div>
-              <div className={styles.evidence}>
-                <ul>
-                  {project.evidence.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-                <div className={styles.proof}>
-                  {project.proof.map((link) => (
-                    <ExternalLink
-                      key={link.href}
-                      href={link.href}
-                      className="text-link"
-                      label={t.a11y.projectLink(project.title, link.label)}
-                    >
-                      {link.label}<Arrow />
-                    </ExternalLink>
-                  ))}
-                </div>
-              </div>
-            </li>
-          ))}
-        </ol>
-        <h3 className={styles.moreTitle}>{t.work.moreTitle}</h3>
-        <ul className={styles.more}>
-          {t.openSourceProjects.map((project) => (
-            <li key={project.id}>
-              <h4>{project.title}</h4>
-              <p>{project.blurb}</p>
-              <ExternalLink
-                href={project.href}
-                className="text-link"
-                label={t.a11y.openSourceLink(project.title)}
+              <article
+                className={styles.card}
+                aria-labelledby={`project-${project.id}`}
               >
-                {t.work.viewSource}
-                <Arrow />
-              </ExternalLink>
+                <div className={styles.media}>
+                  <ScreenshotButton image={project.image} />
+                </div>
+                <div className={styles.copy}>
+                  <h3 id={`project-${project.id}`}>{project.title}</h3>
+                  <p className={styles.description}>{project.summary}</p>
+                  <ul className={styles.tags}>
+                    {project.tags.map((tag) => (
+                      <li key={tag}>{tag}</li>
+                    ))}
+                  </ul>
+                  <div className={styles.actions}>
+                    {project.actions.demo ? (
+                      <ExternalLink
+                        href={project.actions.demo}
+                        className="btn btn--primary"
+                        label={t.a11y.projectLink(project.title, t.work.liveDemo)}
+                      >
+                        {t.work.liveDemo}
+                      </ExternalLink>
+                    ) : null}
+                    <ExternalLink
+                      href={project.actions.github}
+                      className="btn btn--outline"
+                      label={t.a11y.projectLink(project.title, t.work.github)}
+                    >
+                      {t.work.github}
+                    </ExternalLink>
+                  </div>
+                  {project.demoPath ? (
+                    <p className={styles.demoPath}>{project.demoPath}</p>
+                  ) : null}
+                  <TechnicalDetails project={project} />
+                </div>
+              </article>
             </li>
           ))}
         </ul>

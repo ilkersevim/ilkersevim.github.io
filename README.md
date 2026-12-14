@@ -6,9 +6,9 @@
 [![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 [![Node.js 24](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
-Professional website for İlker Sevim, Flutter Cross-Platform Developer & Senior iOS Engineer. Live at [ilkersevim.github.io](https://ilkersevim.github.io/). Flutter and Apple work leads; Android and React are personal portfolio projects. Work preference: remote from Istanbul, Türkiye; hybrid in Istanbul. The site includes technical evidence, dated test runs and separate Flutter / iOS CV downloads.
+Professional website for İlker Sevim, Senior Mobile Engineer (Flutter & native iOS). Live at [ilkersevim.github.io](https://ilkersevim.github.io/). It leads with a hiring summary, Flutter and iOS CV downloads and a professional-experience timeline, followed by project cards with expandable technical details, published Dart packages and grouped skills. His Android experience includes the Carrefour app in Java at AMVG, Java/JNI integrations at Triodor and Kotlin platform channels in Flutter. The Jetpack Compose demo and React portfolio are personal projects. Available for remote, hybrid (Istanbul) and contract roles.
 
-![İlker Sevim — Flutter Cross-Platform Developer & Senior iOS Engineer](public/og.png)
+![İlker Sevim — Senior Mobile Engineer, Flutter & Native iOS](public/og.png)
 
 ## For technical reviewers
 
@@ -16,7 +16,7 @@ Suggested reading order:
 
 | Priority | What to open | Why |
 | --- | --- | --- |
-| 1 | [Flutter reviewer path](https://github.com/redjadet/flutter_bloc_app#reviewer-path) | Persist and replay offline counter writes; stale-read and queue regressions |
+| 1 | [Flutter reviewer path](https://github.com/redjadet/flutter_bloc_app#reviewer-path) | Offline social feed: a stale queued write must not override the latest user intent |
 | 2 | [Apple three-minute path](https://github.com/redjadet/super_demo_ios/blob/main/docs/portfolio.md#3-minute-path) | Preserve the latest bookmark intent during an in-flight request; macOS and local watchOS / tvOS demos |
 | 3 | [Android three-minute path](https://github.com/redjadet/super_demo_android/blob/main/docs/portfolio.md#3-minute-path) | Room transaction race, offline feed, CRUD and deep links |
 | 4 | [This repository](https://github.com/redjadet/react-web-portfolio) | Viewport-height navigation geometry, nine locales and accessible controls |
@@ -57,9 +57,9 @@ Pre-merge gate: [docs/pre-merge-checklist.md](docs/pre-merge-checklist.md). PRs 
 
 ## Update content
 
-Edit `src/content/profile.ts`, `projects.ts`, `projectCatalog.ts`, `skills.ts` and `src/i18n/messages.ts`. Platform links and pinned run references live once in `projectCatalog.ts`; copy is translated in nine locales. Keep `index.html` defaults and the sharing image consistent with the English identity.
+Edit `src/content/` (`profile.ts` for identity and availability, `cv.ts` for CV downloads, `experience.ts`, `projectCatalog.ts`, `projectCopy.ts`, `projectDetails.ts`, `packages.ts`, `skills.ts`) and the per-locale interface strings in `src/i18n/ui/`. Platform links and pinned run references live once in `projectCatalog.ts`; copy is translated in nine locales (technical write-ups are English outside EN/TR). Keep `index.html` defaults and the sharing image consistent with the English identity.
 
-Put static assets in `public/`; reference them through `import.meta.env.BASE_URL` so asset paths stay correct for the org-site root (`base: '/'`). [Asset provenance](docs/portfolio-assets.md) records the real app screenshots and unchanged CV PDFs. The sharing image source is `scripts/og.html`: serve it with `pnpm dev`, open `/scripts/og.html` at 1200 × 630, then capture that viewport as `public/og.png`.
+Put static assets in `public/`; reference them through `import.meta.env.BASE_URL` so asset paths stay correct for the org-site root (`base: '/'`). [Asset provenance](docs/portfolio-assets.md) records the real app screenshots and unchanged CV PDFs. The sharing image source is `scripts/og.html`: open it at a 1200 × 630 viewport in Chromium and capture that viewport as `public/og.png`.
 
 ## Deploy
 

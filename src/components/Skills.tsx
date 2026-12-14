@@ -12,14 +12,15 @@ export function Skills() {
         </h2>
         <p className="section__lead">{t.skills.lead}</p>
         <div className={styles.grid}>
-          {t.skillGroups.map((group) => (
+          {t.skills.groups.map((group) => (
             <article key={group.id} className={styles.group}>
               <h3>{group.title}</h3>
-              <ul>
+              <ul className={styles.items}>
                 {group.items.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+              {group.note ? <p className={styles.note}>{group.note}</p> : null}
             </article>
           ))}
         </div>

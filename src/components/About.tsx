@@ -30,10 +30,6 @@ export function About() {
             <dd>{t.profile.arrangements}</dd>
           </div>
           <div>
-            <dt>{t.about.availability}</dt>
-            <dd>{t.profile.availability}</dd>
-          </div>
-          <div>
             <dt>{t.about.education}</dt>
             <dd>
               {educationLines.map((line, index) => (

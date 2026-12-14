@@ -23,14 +23,14 @@ function notifyScroll() {
 }
 
 beforeEach(() => {
-  tops = { work: -3000, skills: -1000, about: -100, contact: 700 }
+  tops = { experience: -5000, work: -3000, packages: -2000, skills: -1000, about: -100, contact: 700 }
   frames = new Map()
   let frameId = 0
   disconnect.mockClear()
   Object.defineProperty(window, 'innerHeight', { configurable: true, value: 1000 })
   document.documentElement.style.scrollPaddingTop = '96px'
   fixture = document.createElement('div')
-  fixture.innerHTML = '<header></header><section id="work"></section><section id="skills"></section><section id="about"></section><section id="contact"></section>'
+  fixture.innerHTML = '<header></header><section id="experience"></section><section id="work"></section><section id="packages"></section><section id="skills"></section><section id="about"></section><section id="contact"></section>'
   document.body.append(fixture)
   for (const id of Object.keys(tops) as SectionId[]) {
     vi.spyOn(document.getElementById(id)!, 'getBoundingClientRect')
@@ -76,11 +76,20 @@ describe('active section from current geometry', () => {
     expect(result.current).toBe('contact')
   })
 
-  it('clears the active link when scrolling back above Work', () => {
+  it('clears the active link when scrolling back above Experience', () => {
     const { result } = renderHook(useActiveSection)
-    tops = { work: 500, skills: 1500, about: 2500, contact: 3500 }
+    tops = { experience: 500, work: 1500, packages: 2000, skills: 2500, about: 3500, contact: 4500 }
     notifyScroll()
     expect(result.current).toBeNull()
+    tops.experience = 350
+    notifyScroll()
+    expect(result.current).toBe('experience')
+  })
+
+  it('hands over from Experience to Projects at the reading line', () => {
+    tops = { experience: -200, work: 600, packages: 1200, skills: 2000, about: 3000, contact: 4000 }
+    const { result } = renderHook(useActiveSection)
+    expect(result.current).toBe('experience')
     tops.work = 350
     notifyScroll()
     expect(result.current).toBe('work')

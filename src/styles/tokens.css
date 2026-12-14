@@ -2,7 +2,7 @@
 [data-theme='light'] {
   /* Color roles */
   --ink: #102f3b;
-  --muted: #48616b;
+  --muted: #3f5762;
   --bg: #fff;
   --surface: #f3f7f8;
   --line: #cddce0;
@@ -41,35 +41,35 @@
   --text-lg: 1.125rem;
   --text-xl: 1.5rem;
   --text-2xl: clamp(1.75rem, 3.4vw + 0.85rem, 2.75rem);
-  --text-hero: clamp(3rem, 6vw, 4.75rem);
-  --text-role: clamp(1.35rem, 2.2vw, 1.75rem);
+  --text-hero: clamp(2.25rem, 4.2vw + 0.5rem, 3.25rem);
+  --text-role: clamp(1.15rem, 1.4vw + 0.55rem, 1.5rem);
 
   /* Motion */
   --ease: ease;
   --duration-fast: 120ms;
   --duration: 160ms;
 
-  --font-display: 'Syne', 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-display: 'Manrope', 'Avenir Next', 'Segoe UI', sans-serif;
   --font-body: 'Manrope', 'Avenir Next', 'Segoe UI', sans-serif;
   color-scheme: light;
 }
 
 html[lang='ar'] {
-  --font-display: 'Noto Sans Arabic', 'Syne', 'Avenir Next', 'Segoe UI',
+  --font-display: 'Noto Sans Arabic', 'Manrope', 'Avenir Next', 'Segoe UI',
     sans-serif;
   --font-body: 'Noto Sans Arabic', 'Manrope', 'Avenir Next', 'Segoe UI',
     sans-serif;
 }
 
 html[lang='ja'] {
-  --font-display: 'Noto Sans JP', 'Syne', 'Hiragino Sans', 'Yu Gothic',
+  --font-display: 'Noto Sans JP', 'Manrope', 'Hiragino Sans', 'Yu Gothic',
     sans-serif;
   --font-body: 'Noto Sans JP', 'Manrope', 'Hiragino Sans', 'Yu Gothic',
     sans-serif;
 }
 
 html[lang='zh'] {
-  --font-display: 'Noto Sans SC', 'Syne', 'PingFang SC', 'Microsoft YaHei',
+  --font-display: 'Noto Sans SC', 'Manrope', 'PingFang SC', 'Microsoft YaHei',
     sans-serif;
   --font-body: 'Noto Sans SC', 'Manrope', 'PingFang SC', 'Microsoft YaHei',
     sans-serif;

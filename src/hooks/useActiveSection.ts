@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const sectionIds = ['work', 'skills', 'about', 'contact'] as const
+const sectionIds = ['experience', 'work', 'packages', 'skills', 'about', 'contact'] as const
 export type SectionId = (typeof sectionIds)[number]
 
 export function useActiveSection(): SectionId | null {

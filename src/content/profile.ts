@@ -1,14 +1,18 @@
+import type { Locale } from '../i18n/locale'
+
 export type ProfileCopy = {
+  /** "Title | Specialisation" — the hero splits on " | ". */
   role: string
   headline: string
-  support: string
+  basedLine: string
+  availabilityLine: string
   location: string
-  locationShort: string
   arrangements: string
-  availability: string
+  contactTitle: string
+  contactNote: string
 }
 
-/** Shared identity — not localized. */
+/** Shared identity — not localized. Availability copy lives in `profileCopy`. */
 export const profile = {
   name: 'İlker Sevim',
   email: 'ilkersevim2007@gmail.com',
@@ -20,91 +24,133 @@ export const profile = {
 } as const
 
 export const profileCopyEn: ProfileCopy = {
-  role: "Flutter Cross-Platform Developer & Senior iOS Engineer",
-  headline: "I build Flutter apps and native Apple experiences, with personal Android and React projects.",
-  support: "Explore offline changes, request races and the design decisions behind them — with regression tests and dated run records.",
+  role: 'Senior Mobile Engineer | Flutter & Native iOS',
+  headline:
+    '10+ years of mobile engineering experience across banking, payments, telecommunications and secure communications. I build cross-platform applications with Flutter and Qt/QML, develop native iOS software, and lead mobile architecture and delivery.',
+  basedLine: 'Based in Istanbul, Türkiye · UTC+3',
+  availabilityLine: 'Available for remote, hybrid and contract opportunities.',
   location: 'Istanbul, Türkiye · UTC+3',
-  locationShort: 'Istanbul, Türkiye',
-  arrangements: "Remote from Istanbul, Türkiye; hybrid in Istanbul",
-  availability: 'Immediate · Full-time & contract',
+  arrangements: 'Remote, hybrid in Istanbul, or contract-based',
+  contactTitle: 'Available for Flutter and iOS Engineering Roles',
+  contactNote:
+    'I’m based in Istanbul, Türkiye, and available for remote opportunities, hybrid positions in Istanbul, and contract-based mobile development projects.',
 }
 
 export const profileCopyTr: ProfileCopy = {
-  role: "Flutter Çoklu Platform Geliştiricisi ve Kıdemli iOS Mühendisi",
-  headline: "Flutter ve Apple uygulamaları geliştiriyorum; Android ve React çalışmalarımı kişisel projelerde gösteriyorum.",
-  support: "Çevrimdışı değişiklikler, istek yarışları ve tasarım kararları: ilgili regresyon testleri ve tarihli çalıştırma kayıtlarıyla incelenebilir.",
+  role: 'Kıdemli Mobil Yazılım Mühendisi | Flutter ve Native iOS',
+  headline:
+    'Bankacılık, ödeme sistemleri, telekomünikasyon ve güvenli iletişim alanlarında 10 yılı aşkın mobil yazılım deneyimine sahibim. Flutter ve Qt/QML ile çapraz platform uygulamalar geliştiriyor, iOS uygulamalarında mimari tasarım ve ürün geliştirme süreçlerine liderlik ediyorum.',
+  basedLine: 'İstanbul, Türkiye · UTC+3',
+  availabilityLine:
+    'Uzaktan, hibrit ve sözleşmeli çalışma fırsatlarına açığım.',
   location: 'İstanbul, Türkiye · UTC+3',
-  locationShort: 'İstanbul, Türkiye',
-  arrangements: "İstanbul/Türkiye’den uzaktan; İstanbul’da hibrit",
-  availability: 'Hemen · Tam zamanlı ve sözleşmeli',
+  arrangements: 'Uzaktan, İstanbul’da hibrit veya sözleşmeli',
+  contactTitle: 'Flutter ve iOS Mühendisliği Rollerine Açığım',
+  contactNote:
+    'İstanbul’da yaşıyorum; uzaktan çalışma fırsatlarına, İstanbul’da hibrit pozisyonlara ve sözleşmeli mobil uygulama geliştirme projelerine açığım.',
 }
 
 export const profileCopyFr: ProfileCopy = {
-  role: "Développeur Flutter multiplateforme et ingénieur iOS senior",
-  headline: "Je développe des apps Flutter et Apple, avec des projets personnels Android et React.",
-  support: "Modifications hors ligne, requêtes concurrentes et choix de conception : tests de régression et exécutions datées à l’appui.",
+  role: 'Ingénieur mobile senior | Flutter et iOS natif',
+  headline:
+    'Plus de 10 ans d’expérience en ingénierie mobile dans la banque, les paiements, les télécommunications et les communications sécurisées. Je développe des applications multiplateformes avec Flutter et Qt/QML, des logiciels iOS natifs, et je pilote l’architecture et la livraison mobiles.',
+  basedLine: 'Basé à Istanbul, Türkiye · UTC+3',
+  availabilityLine:
+    'Disponible pour des missions à distance, hybrides et en contrat.',
   location: 'Istanbul, Türkiye · UTC+3',
-  locationShort: 'Istanbul, Türkiye',
-  arrangements: "À distance depuis Istanbul, Türkiye ; hybride à Istanbul",
-  availability: 'Disponible immédiatement · CDI et contrat',
-}
-
-export const profileCopyAr: ProfileCopy = {
-  role: "مطور Flutter متعدد المنصات ومهندس iOS أول",
-  headline: "أطور تطبيقات Flutter وApple، إلى جانب مشاريع شخصية على Android وReact.",
-  support: "تغييرات دون اتصال وسباقات الطلبات وقرارات التصميم، مع اختبارات تراجع وسجلات تشغيل مؤرخة.",
-  location: 'إسطنبول، تركيا · UTC+3',
-  locationShort: 'إسطنبول، تركيا',
-  arrangements: "عن بُعد من إسطنبول، تركيا؛ هجين في إسطنبول",
-  availability: 'متاح فورًا · دوام كامل وعقود',
-}
-
-export const profileCopyJa: ProfileCopy = {
-  role: "Flutter クロスプラットフォーム開発者 ＆ シニア iOS エンジニア",
-  headline: "Flutter・Apple 向けアプリを開発し、個人プロジェクトで Android と React にも取り組んでいます。",
-  support: "オフライン変更やリクエスト競合への設計判断を、回帰テストと日付付き実行記録から確認できます。",
-  location: 'トルコ・イスタンブール · UTC+3',
-  locationShort: 'トルコ・イスタンブール',
-  arrangements: "トルコ・イスタンブールからリモート、またはイスタンブールでハイブリッド",
-  availability: '即応可能 · フルタイムおよび契約',
+  arrangements: 'À distance, hybride à Istanbul ou en contrat',
+  contactTitle: 'Disponible pour des postes d’ingénierie Flutter et iOS',
+  contactNote:
+    'Je suis basé à Istanbul, en Türkiye, et disponible pour des opportunités à distance, des postes hybrides à Istanbul et des missions de développement mobile sous contrat.',
 }
 
 export const profileCopyEs: ProfileCopy = {
-  role: "Desarrollador Flutter multiplataforma e ingeniero sénior de iOS",
-  headline: "Desarrollo apps Flutter y Apple, con proyectos personales de Android y React.",
-  support: "Cambios sin conexión, solicitudes concurrentes y decisiones de diseño, con pruebas de regresión y ejecuciones fechadas.",
+  role: 'Ingeniero móvil sénior | Flutter e iOS nativo',
+  headline:
+    'Más de 10 años de experiencia en ingeniería móvil en banca, pagos, telecomunicaciones y comunicaciones seguras. Creo aplicaciones multiplataforma con Flutter y Qt/QML, desarrollo software nativo para iOS y lidero la arquitectura y la entrega móvil.',
+  basedLine: 'Con sede en Estambul, Türkiye · UTC+3',
+  availabilityLine:
+    'Disponible para oportunidades remotas, híbridas y por contrato.',
   location: 'Estambul, Türkiye · UTC+3',
-  locationShort: 'Estambul, Türkiye',
-  arrangements: "Remoto desde Estambul, Türkiye; híbrido en Estambul",
-  availability: 'Disponible de inmediato · Jornada completa y contrato',
+  arrangements: 'Remoto, híbrido en Estambul o por contrato',
+  contactTitle: 'Disponible para puestos de ingeniería Flutter e iOS',
+  contactNote:
+    'Resido en Estambul, Türkiye, y estoy disponible para oportunidades remotas, puestos híbridos en Estambul y proyectos de desarrollo móvil por contrato.',
 }
 
 export const profileCopyDe: ProfileCopy = {
-  role: "Flutter-Cross-Platform-Entwickler & Senior iOS Engineer",
-  headline: "Ich entwickle Flutter- und Apple-Apps sowie persönliche Android- und React-Projekte.",
-  support: "Offline-Änderungen, konkurrierende Anfragen und Entwurfsentscheidungen — mit Regressionstests und datierten Testläufen.",
+  role: 'Senior Mobile Engineer | Flutter & natives iOS',
+  headline:
+    'Über 10 Jahre Erfahrung in der mobilen Softwareentwicklung in Banking, Zahlungsverkehr, Telekommunikation und sicherer Kommunikation. Ich entwickle plattformübergreifende Apps mit Flutter und Qt/QML, native iOS-Software und leite mobile Architektur und Delivery.',
+  basedLine: 'Ansässig in Istanbul, Türkiye · UTC+3',
+  availabilityLine: 'Verfügbar für Remote-, Hybrid- und Vertragsprojekte.',
   location: 'Istanbul, Türkiye · UTC+3',
-  locationShort: 'Istanbul, Türkiye',
-  arrangements: "Remote aus Istanbul, Türkiye; hybrid in Istanbul",
-  availability: 'Sofort verfügbar · Vollzeit und Vertrag',
+  arrangements: 'Remote, hybrid in Istanbul oder vertragsbasiert',
+  contactTitle: 'Verfügbar für Flutter- und iOS-Engineering-Rollen',
+  contactNote:
+    'Ich lebe in Istanbul, Türkiye, und bin offen für Remote-Stellen, Hybrid-Positionen in Istanbul und vertragsbasierte Mobile-Projekte.',
 }
 
 export const profileCopyIt: ProfileCopy = {
-  role: "Sviluppatore Flutter multipiattaforma e ingegnere iOS senior",
-  headline: "Sviluppo app Flutter e Apple, con progetti personali Android e React.",
-  support: "Modifiche offline, richieste concorrenti e scelte progettuali, con test di regressione ed esecuzioni datate.",
+  role: 'Senior Mobile Engineer | Flutter e iOS nativo',
+  headline:
+    'Oltre 10 anni di esperienza nell’ingegneria mobile in ambito bancario, pagamenti, telecomunicazioni e comunicazioni sicure. Sviluppo app multipiattaforma con Flutter e Qt/QML, software iOS nativo e guido architettura e delivery mobile.',
+  basedLine: 'Sede a Istanbul, Türkiye · UTC+3',
+  availabilityLine: 'Disponibile per opportunità remote, ibride e a contratto.',
   location: 'Istanbul, Türkiye · UTC+3',
-  locationShort: 'Istanbul, Türkiye',
-  arrangements: "Da remoto da Istanbul, Türkiye; ibrido a Istanbul",
-  availability: 'Disponibile subito · Tempo pieno e contratto',
+  arrangements: 'Da remoto, ibrido a Istanbul o a contratto',
+  contactTitle: 'Disponibile per ruoli di ingegneria Flutter e iOS',
+  contactNote:
+    'Vivo a Istanbul, in Türkiye, e sono disponibile per opportunità da remoto, posizioni ibride a Istanbul e progetti di sviluppo mobile a contratto.',
+}
+
+export const profileCopyAr: ProfileCopy = {
+  role: 'مهندس تطبيقات جوال أول | Flutter وiOS الأصلي',
+  headline:
+    'أكثر من 10 سنوات من الخبرة في هندسة تطبيقات الجوال في القطاع المصرفي والمدفوعات والاتصالات والتواصل الآمن. أبني تطبيقات متعددة المنصات باستخدام Flutter وQt/QML، وأطوّر برمجيات iOS الأصلية، وأقود الهندسة المعمارية للتطبيقات وتسليمها.',
+  basedLine: 'مقيم في إسطنبول، تركيا · UTC+3',
+  availabilityLine: 'متاح لفرص العمل عن بُعد والهجينة والتعاقدية.',
+  location: 'إسطنبول، تركيا · UTC+3',
+  arrangements: 'عن بُعد أو هجين في إسطنبول أو بعقود',
+  contactTitle: 'متاح لوظائف هندسة Flutter وiOS',
+  contactNote:
+    'أقيم في إسطنبول، تركيا، وأنا متاح لفرص العمل عن بُعد، والوظائف الهجينة في إسطنبول، ومشاريع تطوير تطبيقات الجوال بالعقود.',
+}
+
+export const profileCopyJa: ProfileCopy = {
+  role: 'シニアモバイルエンジニア | Flutter とネイティブ iOS',
+  headline:
+    '金融、決済、通信、セキュアコミュニケーション分野で10年以上のモバイル開発経験があります。Flutter と Qt/QML でクロスプラットフォームアプリを構築し、ネイティブ iOS ソフトウェアを開発し、モバイルのアーキテクチャとデリバリーをリードしています。',
+  basedLine: 'トルコ・イスタンブール在住 · UTC+3',
+  availabilityLine: 'リモート、ハイブリッド、契約ベースの案件に対応可能です。',
+  location: 'トルコ・イスタンブール · UTC+3',
+  arrangements: 'リモート、イスタンブールでのハイブリッド、または契約',
+  contactTitle: 'Flutter / iOS エンジニア職に対応可能です',
+  contactNote:
+    'トルコ・イスタンブール在住で、リモート勤務、イスタンブールでのハイブリッド勤務、契約ベースのモバイル開発案件に対応できます。',
 }
 
 export const profileCopyZh: ProfileCopy = {
-  role: "Flutter 跨平台开发者与高级 iOS 工程师",
-  headline: "我开发 Flutter 和 Apple 应用，也通过个人项目实践 Android 与 React。",
-  support: "从离线修改、请求竞争到设计决策，均可查看回归测试和有日期的运行记录。",
+  role: '高级移动工程师 | Flutter 与原生 iOS',
+  headline:
+    '拥有 10 年以上移动开发经验，涵盖银行、支付、电信与安全通信领域。使用 Flutter 和 Qt/QML 构建跨平台应用，开发原生 iOS 软件，并主导移动端架构与交付。',
+  basedLine: '常驻土耳其伊斯坦布尔 · UTC+3',
+  availabilityLine: '可接受远程、混合办公及合同制机会。',
   location: '土耳其伊斯坦布尔 · UTC+3',
-  locationShort: '土耳其伊斯坦布尔',
-  arrangements: "从土耳其伊斯坦布尔远程办公；伊斯坦布尔混合办公",
-  availability: '可立即到岗 · 全职与合同制',
+  arrangements: '远程、伊斯坦布尔混合办公或合同制',
+  contactTitle: '可承接 Flutter 与 iOS 工程岗位',
+  contactNote:
+    '我常驻土耳其伊斯坦布尔，可接受远程工作、伊斯坦布尔的混合办公岗位以及合同制移动开发项目。',
+}
+
+export const profileCopy: Record<Locale, ProfileCopy> = {
+  en: profileCopyEn,
+  tr: profileCopyTr,
+  fr: profileCopyFr,
+  es: profileCopyEs,
+  de: profileCopyDe,
+  it: profileCopyIt,
+  ar: profileCopyAr,
+  ja: profileCopyJa,
+  zh: profileCopyZh,
 }

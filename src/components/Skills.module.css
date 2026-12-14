@@ -19,15 +19,29 @@
   margin: 0 0 0.6rem;
   letter-spacing: -0.025em;
 }
-.group ul {
-  list-style: none;
-  padding: 0;
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
   margin: 0;
-  color: var(--muted);
-  display: grid;
-  gap: 0.28rem;
-  font-size: var(--text-md);
+  padding: 0;
+  list-style: none;
+}
+.items li {
+  padding: 0.15rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
   line-height: 1.5;
+}
+.note {
+  margin: var(--space-3) 0 0;
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: 1.55;
 }
 @media (max-width: 650px) {
   .grid {

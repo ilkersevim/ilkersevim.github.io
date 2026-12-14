@@ -1,0 +1,73 @@
+.trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+  cursor: zoom-in;
+  aspect-ratio: 4 / 5;
+}
+.trigger img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform var(--duration) var(--ease);
+}
+.trigger:hover img {
+  transform: scale(1.02);
+}
+.dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  max-width: min(94vw, 34rem);
+  max-height: 94vh;
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--ink);
+  overflow: auto;
+}
+.dialog::backdrop {
+  background: rgb(7 18 24 / 0.78);
+}
+.full {
+  width: auto;
+  max-width: 100%;
+  max-height: calc(94vh - 4.5rem);
+  margin-inline: auto;
+  border-radius: calc(var(--radius) - 2px);
+  object-fit: contain;
+}
+.close {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 0 var(--space-2) auto;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.close:hover {
+  background: var(--accent-soft);
+}
+@media (prefers-reduced-motion: reduce) {
+  .trigger img {
+    transition: none;
+  }
+  .trigger:hover img {
+    transform: none;
+  }
+}

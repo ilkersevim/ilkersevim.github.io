@@ -42,15 +42,28 @@ describe('i18n message key parity', () => {
     }
   })
 
+  it.each(LOCALES)('keeps the education dates and Android work history consistent in %s', (locale) => {
+    const { about } = getMessages(locale)
+    expect(about.educationValue).toContain('2006–2011')
+    expect(about.educationValue).toContain('2012–2014')
+
+    const bio = about.paragraphs.join(' ')
+    for (const term of ['AMVG', 'Java', 'Triodor', 'JNI', 'Jetpack Compose']) {
+      expect(bio).toContain(term)
+    }
+  })
+
   it('requires non-empty string leaves for every locale', () => {
     for (const locale of LOCALES) {
       const messages = getMessages(locale)
       expect(messages.meta.title.length).toBeGreaterThan(0)
       expect(messages.nav.work.length).toBeGreaterThan(0)
-      expect(messages.hero.exploreWork.length).toBeGreaterThan(0)
+      expect(messages.hero.viewProjects.length).toBeGreaterThan(0)
+      expect(messages.experience.entries.length).toBeGreaterThan(0)
       expect(messages.profile.role.length).toBeGreaterThan(0)
       expect(messages.projects.length).toBeGreaterThan(0)
-      expect(messages.skillGroups.length).toBeGreaterThan(0)
+      expect(messages.skills.groups.length).toBe(8)
+      expect(messages.packages.items.length).toBe(8)
     }
   })
 })
