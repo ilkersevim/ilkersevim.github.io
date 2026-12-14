@@ -21,16 +21,16 @@ The filenames below identify the verified Apple Pages exports. Sizes and hashes 
 
 | Supplied file | Public download | Pages | Bytes |
 | --- | --- | --- | --- |
-| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,984,150 |
-| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,984,108 |
+| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,983,359 |
+| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,983,318 |
 
-Both CVs list Işık University (2006–2011) and Maltepe University (2012–2014). The summaries distinguish professional Android Java and JNI work from the personal Kotlin and Jetpack Compose demo. All six pages were visually checked, and each PDF retained its 62 link destinations.
+Both CVs list Işık University (2006–2011) and Maltepe University (2012–2014). The summaries distinguish professional Android Java and JNI work from the personal Kotlin and Jetpack Compose demo. The AMVG job title uses the same bold black styling as the other experience headings. Removing the LinkedIn search link leaves 61 link annotations in each PDF. All six pages match the previous exports outside the corrected title.
 
 Check both download links against these SHA-256 hashes after building the site.
 
 ```text
-87dfc48d378fe27d1dc39c99eab4874d30d95c859579f4d0f1afdb502a0da880  public/cv/ilker-sevim-flutter.pdf
-e311ed4238de9cec85e5b5d43da7b1bf3e71e4f9899eaa919d9644c5e1d12f10  public/cv/ilker-sevim-ios.pdf
+6aa06ed6a32f567efc3d8de9f8f4fde70191f6ffdf4d43f7c0c70216d2a99f2a  public/cv/ilker-sevim-flutter.pdf
+7d5e837d09a77ee943dce8ae50fe719d983281f7aa612d6b30805c67328c2a1b  public/cv/ilker-sevim-ios.pdf
 ```
 
 Professional Android experience includes Java at AMVG, Java/JNI at Triodor and Kotlin platform integrations in Flutter. The Jetpack Compose demo and React projects are personal work. The site reports 1.5 years of commercial Flutter experience and 3 years of personal Flutter development separately.
