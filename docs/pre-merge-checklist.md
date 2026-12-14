@@ -33,7 +33,7 @@ Working clone remotes:
 - `usersite` → `redjadet/redjadet.github.io` (legacy user site redirect)
 - `orgsite` → `ilkersevim/ilkersevim.github.io` (live org Pages site)
 
-When shipping a tip to production, push the same commit to **all three** remotes’ `main` (owner-only lockdown still applies). Live tip should match across remotes.
+Shipping is automatic: after `CI` / `quality` succeeds on `main`, `.github/workflows/sync-sites.yml` fast-forwards `main` of `orgsite` and `usersite` to the same commit using per-repository deploy keys (secrets `ORGSITE_DEPLOY_KEY`, `USERSITE_DEPLOY_KEY`). Their Pages workflows then deploy. Do not push to those remotes by hand unless the sync fails; see the README *Deploy* section. Live tip should match across remotes.
 
 ## CI workflow
 

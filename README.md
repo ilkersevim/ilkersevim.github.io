@@ -63,9 +63,21 @@ Put static assets in `public/`; reference them through `import.meta.env.BASE_URL
 
 ## Deploy
 
-Live site source of truth for Pages is [`ilkersevim/ilkersevim.github.io`](https://github.com/ilkersevim/ilkersevim.github.io) (org site at `/`). Pushes to `main` there run `.github/workflows/deploy-pages.yml` and publish the app.
+Merging to `main` here publishes https://ilkersevim.github.io/ automatically; nothing needs to be pushed by hand.
 
-This repository (`react-web-portfolio`) remains the working clone and mirrors the same codebase. Legacy hosts stay alive as redirects:
+1. `CI` (job `quality`, the required check) runs on the push to `main`.
+2. When it succeeds, `.github/workflows/sync-sites.yml` runs `scripts/sync-sites.sh`, which fast-forwards `main` of
+   - [`ilkersevim/ilkersevim.github.io`](https://github.com/ilkersevim/ilkersevim.github.io) (live site, Pages in workflow mode) and
+   - [`redjadet/redjadet.github.io`](https://github.com/redjadet/redjadet.github.io) (legacy user site that serves redirects)
+
+   to the same commit.
+3. Each of those repositories runs its own `deploy-pages.yml`, which builds and deploys (the app on the org site, `redirect-usersite/` on the user site). The workflow decides by repository name, so the three repositories keep identical code.
+
+Auth is one SSH **deploy key per target repository** (the `ilkersevim` organisation must allow deploy keys in its settings) (write access to that repository only), stored as the Actions secrets `ORGSITE_DEPLOY_KEY` and `USERSITE_DEPLOY_KEY` of this repository. No secrets are committed. To rotate, generate a new key pair, replace the deploy key in the target repository under *Settings > Deploy keys* and the secret here. If a target `main` diverges (a manual push), the sync fails visibly instead of overwriting it; fast-forward it by hand.
+
+Use *Actions > Sync sites > Run workflow* (dry run is the default) to test without pushing, or untick *dry run* to republish the current `main`.
+
+Legacy hosts stay alive as redirects:
 
 - `https://redjadet.github.io/` → `https://ilkersevim.github.io/` (`redirect-usersite/`)
 - `https://redjadet.github.io/react-web-portfolio/` → `https://ilkersevim.github.io/` (`redirect-pages/`)

@@ -1,0 +1,50 @@
+name: Sync sites
+
+# After CI (job `quality`) succeeds on a push to main, fast-forward the two
+# deployment repositories. Their own Pages workflows then publish:
+#   ilkersevim/ilkersevim.github.io -> the app at https://ilkersevim.github.io/
+#   redjadet/redjadet.github.io     -> redirects to the app
+# See "Automatic deployment" in README.md.
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Run `git push --dry-run` instead of pushing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-sites
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: sync
+    if: >-
+      github.repository == 'redjadet/react-web-portfolio' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fast-forward deployment repositories
+        env:
+          SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          ORGSITE_DEPLOY_KEY: ${{ secrets.ORGSITE_DEPLOY_KEY }}
+          USERSITE_DEPLOY_KEY: ${{ secrets.USERSITE_DEPLOY_KEY }}
+        run: bash scripts/sync-sites.sh
