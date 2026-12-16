@@ -3,11 +3,10 @@ import type { Locale } from '../i18n/locale'
 export type SkillGroup = { id: string; title: string; note: string; items: string[] }
 
 const shared = {
-  flutter: ["BLoC", "Cubit", "Riverpod", "Clean Architecture", "Platform Channels"],
+  flutter: ["BLoC", "Cubit", "Riverpod", "Platform Channels"],
   apple: ["Swift", "UIKit", "Objective-C", "Objective-C++", "SwiftUI", "SwiftData"],
   cross: ["Qt", "QML", "Flutter", "Java / JNI", "Swift / Kotlin integration"],
-  architecture: ["OOP", "SOLID", "MVVM", "Dependency injection", "Modularization"],
-  data: ["WebRTC", "REST", "GraphQL", "SQLite", "Realm", "Firebase"],
+  data: ["WebRTC", "REST", "GraphQL", "SQLite", "Realm", "Firebase", "Supabase", "PostgreSQL"],
   additional: ["C++", "C#", "React", "TypeScript", "Kotlin", "Jetpack Compose"],
 }
 
@@ -87,7 +86,7 @@ export function buildSkillGroups(locale: Locale): SkillGroup[] {
     flutter: shared.flutter,
     apple: shared.apple,
     cross: shared.cross,
-    architecture,
+    architecture: ["Clean Architecture", ...architecture],
     data: shared.data,
     quality,
     additional: shared.additional,
