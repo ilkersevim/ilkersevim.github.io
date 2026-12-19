@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const de: UiStrings = {
   meta: {
     title: "İlker Sevim | Senior Mobile Engineer – Flutter, iOS & Qt",
-    description: "Senior Mobile Engineer mit über 10 Jahren Erfahrung. Flutter, natives iOS, Qt/QML und skalierbare App-Architektur. Ansässig in Istanbul, offen für Remote-Rollen.",
+    description: "Senior Mobile Engineer mit über 10 Jahren Erfahrung. Flutter, natives iOS und mobile Architektur. Ansässig in Istanbul, offen für Remote-Stellen.",
     ogLocale: "de_DE",
   },
   a11y: {
@@ -46,7 +46,7 @@ export const de: UiStrings = {
   },
   experience: {
     title: "Berufserfahrung",
-    lead: "Mobile Entwicklung in Banking, Zahlungsverkehr, Telekommunikation und sicherer Kommunikation, in umgekehrter chronologischer Reihenfolge.",
+    lead: "Entscheidungen zu mobiler Architektur und Releases in Banking, Zahlungsverkehr, Telekommunikation und sicherer Kommunikation.",
     tech: "Technologien",
     showDetails: "Details anzeigen",
     products: "Produkte & Links",
@@ -100,9 +100,9 @@ export const de: UiStrings = {
   about: {
     title: "Über mich & Ausbildung",
     paragraphs: [
-      "Ich bin Mobile-Entwickler in Istanbul und habe in Banken, Zahlungsverkehr, Telekommunikation und sicherer Kommunikation gearbeitet. Ich habe 1,5 Jahre kommerzielle Flutter-Erfahrung. Meine privaten Flutter-Projekte erstrecken sich über 3 Jahre.",
-      "Ich habe iOS-Apps mit Swift, UIKit, Objective-C und WebRTC entwickelt. Bei AMVG entwickelte ich die Android-App von Carrefour in Java. Bei Triodor band ich Android-Funktionen über Java und JNI in Qt/QML-Apps ein. In eigenen Projekten arbeite ich mit SwiftUI, SwiftData, Swift Concurrency, Jetpack Compose und React.",
-      "Ich habe Mobile-Teams geleitet, Entwickler begleitet und Builds und Releases automatisiert. Mit Cursor und Codex begrenze ich Änderungen, prüfe den Code und verifiziere Ergebnisse durch Tests.",
+      "Ich beginne mit der kleinsten Version, die das Problem der Nutzer löst. Ich messe, wo die App langsamer wird, und priorisiere Performance und Skalierung, wenn ein zentraler Ablauf gefährdet ist. In einer persönlichen Telemetrie-Demo bündele ich einen 60-Hz-Datenstrom im nativen Code. Die Anzeige wird standardmäßig 4 Mal pro Sekunde aktualisiert, um die Oberfläche zu entlasten.",
+      "Beispielsweise würde ich Entwürfe und Offline-Lesezugriff auf dem Gerät belassen. Der Server würde den gemeinsamen Kontostatus für mehrere Geräte verwalten und Zahlungen bestätigen. In einer App für Berichte könnten Gäste Beispielberichte ansehen. Zum Speichern wäre eine Anmeldung nötig, und der geplante Versand wäre Abonnenten vorbehalten.",
+      "Ich habe 1,5 Jahre kommerzielle Erfahrung mit Flutter. Meine persönlichen Flutter-Projekte erstrecken sich über 3 Jahre.",
     ],
     location: "Standort",
     arrangements: "Arbeitsmodell",

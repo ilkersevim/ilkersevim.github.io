@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const es: UiStrings = {
   meta: {
     title: "İlker Sevim | Ingeniero móvil sénior – Flutter, iOS y Qt",
-    description: "Ingeniero móvil sénior con más de 10 años de experiencia. Flutter, iOS nativo, Qt/QML y arquitectura de apps escalable. Con sede en Estambul, abierto a puestos remotos.",
+    description: "Ingeniero móvil sénior con más de 10 años de experiencia en desarrollo móvil. Flutter, iOS nativo y arquitectura móvil. En Estambul, abierto a trabajo remoto.",
     ogLocale: "es_ES",
   },
   a11y: {
@@ -46,7 +46,7 @@ export const es: UiStrings = {
   },
   experience: {
     title: "Experiencia profesional",
-    lead: "Ingeniería móvil en banca, pagos, telecomunicaciones y comunicaciones seguras, en orden cronológico inverso.",
+    lead: "Decisiones de arquitectura y lanzamiento en banca, pagos, telecomunicaciones y comunicaciones seguras.",
     tech: "Tecnologías",
     showDetails: "Mostrar detalles",
     products: "Productos y enlaces",
@@ -100,9 +100,9 @@ export const es: UiStrings = {
   about: {
     title: "Acerca de mí y formación",
     paragraphs: [
-      "Soy ingeniero móvil en Estambul, con experiencia en banca, pagos, telecomunicaciones y comunicaciones seguras. Tengo 1,5 años de experiencia comercial con Flutter. Mi trabajo personal con Flutter abarca 3 años.",
-      "He desarrollado aplicaciones para iOS con Swift, UIKit, Objective-C y WebRTC. En AMVG desarrollé la aplicación de Carrefour para Android en Java. En Triodor integré funciones de Android en aplicaciones Qt/QML mediante Java y JNI. En mis proyectos personales utilizo SwiftUI, SwiftData, Swift Concurrency, Jetpack Compose y React.",
-      "He liderado equipos móviles, formado a ingenieros y automatizado compilaciones y publicaciones. Con Cursor y Codex, acoto los cambios, reviso el código y verifico los resultados con pruebas.",
+      "Empiezo por la versión más pequeña que resuelva el problema del usuario. Mido dónde se ralentiza la app y doy prioridad al rendimiento o a la escalabilidad cuando un flujo esencial corre peligro. En una demo personal de telemetría, agrupo datos de un flujo de 60 Hz en código nativo y actualizo la pantalla 4 veces por segundo de forma predeterminada para reducir la carga de la interfaz.",
+      "Por ejemplo, dejaría los borradores y la lectura sin conexión en el dispositivo. El servidor mantendría el estado de la cuenta compartido entre dispositivos y confirmaría los pagos. En una app de informes, permitiría a los invitados explorar ejemplos, pediría iniciar sesión para guardar un informe y reservaría el envío programado para suscriptores.",
+      "Tengo 1,5 años de experiencia comercial con Flutter. Mi trabajo personal con Flutter abarca 3 años.",
     ],
     location: "Ubicación",
     arrangements: "Modalidad de trabajo",

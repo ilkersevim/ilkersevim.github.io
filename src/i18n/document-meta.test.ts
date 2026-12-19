@@ -31,7 +31,6 @@ describe('static index.html metadata', () => {
 
   it('matches the English title and description', () => {
     expect(meta.title).toBe('İlker Sevim | Senior Mobile Engineer – Flutter, iOS & Qt')
-    expect(meta.description).toBe('Senior Mobile Engineer with 10+ years in mobile development. Flutter, native iOS, Qt/QML and scalable app architecture. Based in Istanbul, open to remote roles.')
     expect(decode(/<title>(.*?)<\/title>/.exec(html)![1])).toBe(meta.title)
     for (const attr of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
       const tag = new RegExp(`<meta\\s+${attr}\\s+content="([^"]*)"`).exec(html)
@@ -53,6 +52,7 @@ describe('static index.html metadata', () => {
 
   it('keeps the noscript fallback aligned with the role and CV links', () => {
     expect(html).toContain('Senior Mobile Engineer | Flutter &amp; Native iOS')
+    expect(html.replace(/\s+/g, ' ')).toContain(profile.headline)
     expect(html).toContain('/cv/ilker-sevim-flutter.pdf')
     expect(html).toContain('/cv/ilker-sevim-ios.pdf')
   })

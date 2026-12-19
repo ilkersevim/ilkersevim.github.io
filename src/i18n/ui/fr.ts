@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const fr: UiStrings = {
   meta: {
     title: "İlker Sevim | Ingénieur mobile senior – Flutter, iOS et Qt",
-    description: "Ingénieur mobile senior avec plus de 10 ans d’expérience. Flutter, iOS natif, Qt/QML et architecture d’applications évolutive. Basé à Istanbul, ouvert au télétravail.",
+    description: "Ingénieur mobile senior, plus de 10 ans d’expérience. Flutter, iOS natif et architecture mobile. Basé à Istanbul, ouvert au télétravail.",
     ogLocale: "fr_FR",
   },
   a11y: {
@@ -46,7 +46,7 @@ export const fr: UiStrings = {
   },
   experience: {
     title: "Expérience professionnelle",
-    lead: "Ingénierie mobile dans la banque, les paiements, les télécommunications et les communications sécurisées, de la plus récente à la plus ancienne.",
+    lead: "Des décisions d’architecture et de mise en production dans la banque, les paiements, les télécoms et les communications sécurisées.",
     tech: "Technologies",
     showDetails: "Afficher les détails",
     products: "Produits et liens",
@@ -100,9 +100,9 @@ export const fr: UiStrings = {
   about: {
     title: "À propos et formation",
     paragraphs: [
-      "Ingénieur mobile à Istanbul, j’ai travaillé dans la banque, les paiements, les télécoms et les communications sécurisées. J’ai 1,5 an d’expérience commerciale avec Flutter. Ma pratique personnelle de Flutter s’étend sur 3 ans.",
-      "J’ai développé des applications iOS avec Swift, UIKit, Objective-C et WebRTC. Chez AMVG, j’ai développé l’application Android de Carrefour en Java. Chez Triodor, j’ai intégré des fonctionnalités Android à des applications Qt/QML via Java et JNI. Mes projets personnels explorent SwiftUI, SwiftData, Swift Concurrency, Jetpack Compose et React.",
-      "J’ai dirigé des équipes mobiles, accompagné des développeurs et automatisé les builds et publications. Avec Cursor et Codex, je limite le périmètre des changements, relis le code et vérifie les résultats par des tests.",
+      "Je commence par la version la plus simple qui résout le problème de l’utilisateur. Je mesure les ralentissements et je donne la priorité aux performances ou à la montée en charge si un parcours essentiel est menacé. Dans une démo personnelle de télémétrie, j’agrège un flux à 60 Hz dans le code natif et je limite par défaut l’affichage à 4 mises à jour par seconde pour réduire la charge de l’interface.",
+      "Par exemple, je garderais les brouillons et la lecture hors ligne sur l’appareil, et confierais au serveur l’état du compte partagé entre appareils et la confirmation des paiements. Dans une app de rapports, je laisserais les visiteurs consulter des exemples, demanderais de se connecter pour enregistrer un rapport et réserverais l’envoi programmé aux abonnés.",
+      "J’ai 1,5 an d’expérience professionnelle avec Flutter. Ma pratique personnelle de Flutter s’étend sur 3 ans.",
     ],
     location: "Localisation",
     arrangements: "Modalités de travail",

@@ -26,7 +26,7 @@ export const profile = {
 export const profileCopyEn: ProfileCopy = {
   role: 'Senior Mobile Engineer | Flutter & Native iOS',
   headline:
-    '10+ years of mobile engineering experience across banking, payments, telecommunications and secure communications. I build cross-platform applications with Flutter and Qt/QML, develop native iOS software, and lead mobile architecture and delivery.',
+    'I help teams decide when sharing code speeds up delivery and when native features are worth the extra work. I bring 10+ years in mobile engineering, from payments to secure communications.',
   basedLine: 'Based in Istanbul, Türkiye · UTC+3',
   availabilityLine: 'Available for remote, hybrid and contract opportunities.',
   location: 'Istanbul, Türkiye · UTC+3',
@@ -39,7 +39,7 @@ export const profileCopyEn: ProfileCopy = {
 export const profileCopyTr: ProfileCopy = {
   role: 'Kıdemli Mobil Yazılım Mühendisi | Flutter ve Native iOS',
   headline:
-    'Bankacılık, ödeme sistemleri, telekomünikasyon ve güvenli iletişim alanlarında 10 yılı aşkın mobil yazılım deneyimine sahibim. Flutter ve Qt/QML ile çapraz platform uygulamalar geliştiriyor, iOS uygulamalarında mimari tasarım ve ürün geliştirme süreçlerine liderlik ediyorum.',
+    'Ortak kodun geliştirmeyi ne zaman hızlandırdığına, hangi platforma özgü özelliklerin ise ek emeğe değdiğine ekiplerle birlikte karar veriyorum. Ödeme sistemlerinden güvenli iletişime kadar mobil yazılımda 10 yılı aşkın deneyimim var.',
   basedLine: 'İstanbul, Türkiye · UTC+3',
   availabilityLine:
     'Uzaktan, hibrit ve sözleşmeli çalışma fırsatlarına açığım.',
@@ -53,7 +53,7 @@ export const profileCopyTr: ProfileCopy = {
 export const profileCopyFr: ProfileCopy = {
   role: 'Ingénieur mobile senior | Flutter et iOS natif',
   headline:
-    'Plus de 10 ans d’expérience en ingénierie mobile dans la banque, les paiements, les télécommunications et les communications sécurisées. Je développe des applications multiplateformes avec Flutter et Qt/QML, des logiciels iOS natifs, et je pilote l’architecture et la livraison mobiles.',
+    'J’aide les équipes à décider quand le partage de code accélère la livraison et quand des fonctions natives justifient le travail supplémentaire. J’ai plus de 10 ans d’expérience en développement mobile, des paiements aux communications sécurisées.',
   basedLine: 'Basé à Istanbul, Türkiye · UTC+3',
   availabilityLine:
     'Disponible pour des missions à distance, hybrides et en contrat.',
@@ -67,7 +67,7 @@ export const profileCopyFr: ProfileCopy = {
 export const profileCopyEs: ProfileCopy = {
   role: 'Ingeniero móvil sénior | Flutter e iOS nativo',
   headline:
-    'Más de 10 años de experiencia en ingeniería móvil en banca, pagos, telecomunicaciones y comunicaciones seguras. Creo aplicaciones multiplataforma con Flutter y Qt/QML, desarrollo software nativo para iOS y lidero la arquitectura y la entrega móvil.',
+    'Ayudo a los equipos a decidir cuándo compartir código acelera la entrega y cuándo vale la pena el trabajo adicional de desarrollar funciones nativas. Tengo más de 10 años de experiencia en ingeniería móvil, desde pagos hasta comunicaciones seguras.',
   basedLine: 'Con sede en Estambul, Türkiye · UTC+3',
   availabilityLine:
     'Disponible para oportunidades remotas, híbridas y por contrato.',
@@ -81,7 +81,7 @@ export const profileCopyEs: ProfileCopy = {
 export const profileCopyDe: ProfileCopy = {
   role: 'Senior Mobile Engineer | Flutter & natives iOS',
   headline:
-    'Über 10 Jahre Erfahrung in der mobilen Softwareentwicklung in Banking, Zahlungsverkehr, Telekommunikation und sicherer Kommunikation. Ich entwickle plattformübergreifende Apps mit Flutter und Qt/QML, native iOS-Software und leite mobile Architektur und Delivery.',
+    'Ich helfe Teams zu entscheiden, wann gemeinsamer Code die Auslieferung beschleunigt und wann native Funktionen den zusätzlichen Aufwand wert sind. Ich bringe über 10 Jahre Erfahrung in der mobilen Entwicklung mit, vom Zahlungsverkehr bis zur sicheren Kommunikation.',
   basedLine: 'Ansässig in Istanbul, Türkiye · UTC+3',
   availabilityLine: 'Verfügbar für Remote-, Hybrid- und Vertragsprojekte.',
   location: 'Istanbul, Türkiye · UTC+3',
@@ -94,7 +94,7 @@ export const profileCopyDe: ProfileCopy = {
 export const profileCopyIt: ProfileCopy = {
   role: 'Senior Mobile Engineer | Flutter e iOS nativo',
   headline:
-    'Oltre 10 anni di esperienza nell’ingegneria mobile in ambito bancario, pagamenti, telecomunicazioni e comunicazioni sicure. Sviluppo app multipiattaforma con Flutter e Qt/QML, software iOS nativo e guido architettura e delivery mobile.',
+    'Aiuto i team a decidere quando condividere il codice accelera il rilascio e quando le funzionalità native valgono il lavoro in più. Ho oltre 10 anni di esperienza nello sviluppo mobile, dai pagamenti alle comunicazioni sicure.',
   basedLine: 'Sede a Istanbul, Türkiye · UTC+3',
   availabilityLine: 'Disponibile per opportunità remote, ibride e a contratto.',
   location: 'Istanbul, Türkiye · UTC+3',
@@ -107,7 +107,7 @@ export const profileCopyIt: ProfileCopy = {
 export const profileCopyAr: ProfileCopy = {
   role: 'مهندس تطبيقات جوال أول | Flutter وiOS الأصلي',
   headline:
-    'أكثر من 10 سنوات من الخبرة في هندسة تطبيقات الجوال في القطاع المصرفي والمدفوعات والاتصالات والتواصل الآمن. أبني تطبيقات متعددة المنصات باستخدام Flutter وQt/QML، وأطوّر برمجيات iOS الأصلية، وأقود الهندسة المعمارية للتطبيقات وتسليمها.',
+    'أساعد الفرق على تحديد متى تسرّع مشاركة الشيفرة تسليم التطبيق، ومتى تستحق الميزات الأصلية جهدًا إضافيًا. لديّ أكثر من 10 سنوات من الخبرة في هندسة تطبيقات الجوال، من المدفوعات إلى التواصل الآمن.',
   basedLine: 'مقيم في إسطنبول، تركيا · UTC+3',
   availabilityLine: 'متاح لفرص العمل عن بُعد والهجينة والتعاقدية.',
   location: 'إسطنبول، تركيا · UTC+3',
@@ -120,7 +120,7 @@ export const profileCopyAr: ProfileCopy = {
 export const profileCopyJa: ProfileCopy = {
   role: 'シニアモバイルエンジニア | Flutter とネイティブ iOS',
   headline:
-    '金融、決済、通信、セキュアコミュニケーション分野で10年以上のモバイル開発経験があります。Flutter と Qt/QML でクロスプラットフォームアプリを構築し、ネイティブ iOS ソフトウェアを開発し、モバイルのアーキテクチャとデリバリーをリードしています。',
+    'コードを共有すれば開発が速くなる場面と、手間をかけてでもネイティブ機能を使うべき場面を、チームと一緒に見極めます。決済からセキュアな通信まで、モバイル開発に 10 年以上携わってきました。',
   basedLine: 'トルコ・イスタンブール在住 · UTC+3',
   availabilityLine: 'リモート、ハイブリッド、契約ベースの案件に対応可能です。',
   location: 'トルコ・イスタンブール · UTC+3',
@@ -133,7 +133,7 @@ export const profileCopyJa: ProfileCopy = {
 export const profileCopyZh: ProfileCopy = {
   role: '高级移动工程师 | Flutter 与原生 iOS',
   headline:
-    '拥有 10 年以上移动开发经验，涵盖银行、支付、电信与安全通信领域。使用 Flutter 和 Qt/QML 构建跨平台应用，开发原生 iOS 软件，并主导移动端架构与交付。',
+    '我帮助团队判断何时共享代码能加快交付，何时原生功能值得投入额外的开发时间。从支付到安全通信，我有 10 年以上的移动开发经验。',
   basedLine: '常驻土耳其伊斯坦布尔 · UTC+3',
   availabilityLine: '可接受远程、混合办公及合同制机会。',
   location: '土耳其伊斯坦布尔 · UTC+3',

@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const zh: UiStrings = {
   meta: {
     title: "İlker Sevim | 高级移动工程师 – Flutter、iOS 与 Qt",
-    description: "拥有 10 年以上经验的高级移动工程师。精通 Flutter、原生 iOS、Qt/QML 与可扩展应用架构。常驻伊斯坦布尔，接受远程岗位。",
+    description: "拥有 10 年以上移动开发经验的高级移动工程师，专注于 Flutter、原生 iOS 和移动端架构。常驻伊斯坦布尔，可远程工作。",
     ogLocale: "zh_CN",
   },
   a11y: {
@@ -46,7 +46,7 @@ export const zh: UiStrings = {
   },
   experience: {
     title: "职业经历",
-    lead: "涵盖银行、支付、电信与安全通信领域的移动工程经验，按时间倒序排列。",
+    lead: "银行、支付、电信和安全通信产品中的移动端架构与发布决策。",
     tech: "技术",
     showDetails: "显示详情",
     products: "产品与链接",
@@ -100,9 +100,9 @@ export const zh: UiStrings = {
   about: {
     title: "关于我与教育背景",
     paragraphs: [
-      "我是居住在伊斯坦布尔的移动工程师，曾从事银行、支付、电信和安全通信产品开发。我有 1.5 年 Flutter 商业开发经验。我的个人 Flutter 项目实践跨度为 3 年。",
-      "我使用 Swift、UIKit、Objective-C 和 WebRTC 开发过 iOS 应用。在 AMVG，我用 Java 开发了 Carrefour 的 Android 应用。在 Triodor，我通过 Java 和 JNI 将 Android 功能集成到 Qt/QML 应用中。我的个人项目使用了 SwiftUI、SwiftData、Swift Concurrency、Jetpack Compose 和 React。",
-      "我曾带领移动团队、指导工程师并自动化构建和发布。使用 Cursor 与 Codex 时，我限定变更范围、审查代码，并通过测试验证结果。",
+      "我从能解决用户问题的最小版本做起。我测量应用在哪些环节变慢，并在核心流程受到影响时优先改善性能或扩容。在个人遥测演示中，我用原生代码汇总 60 Hz 的数据流，默认每秒刷新显示 4 次，以减少界面更新的开销。",
+      "例如，我会在设备上处理草稿和离线阅读，把跨设备共享的账户状态和支付确认交给服务器。如果是报表应用，我会允许访客浏览示例报表，要求用户登录后保存报表，并仅向订阅者提供定时发送。",
+      "我有 1.5 年 Flutter 商业开发经验。我的个人 Flutter 项目实践跨度为 3 年。",
     ],
     location: "地点",
     arrangements: "工作方式",

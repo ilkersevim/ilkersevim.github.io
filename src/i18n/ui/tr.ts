@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const tr: UiStrings = {
   meta: {
     title: "İlker Sevim | Kıdemli Mobil Yazılım Mühendisi – Flutter, iOS ve Qt",
-    description: "Mobil yazılım geliştirmede 10 yılı aşkın deneyime sahip kıdemli mobil mühendis. Flutter, native iOS, Qt/QML ve ölçeklenebilir uygulama mimarisi. İstanbul’da yaşıyorum; uzaktan çalışmaya açığım.",
+    description: "Flutter, native iOS ve mobil mimariye odaklanan kıdemli mühendis. Mobil yazılımda 10 yılı aşkın deneyim. İstanbul’da yaşıyorum ve uzaktan çalışmaya açığım.",
     ogLocale: "tr_TR",
   },
   a11y: {
@@ -46,7 +46,7 @@ export const tr: UiStrings = {
   },
   experience: {
     title: "Profesyonel deneyim",
-    lead: "Bankacılık, ödeme, telekomünikasyon ve güvenli iletişim alanlarında mobil mühendislik; en yeniden en eskiye.",
+    lead: "Bankacılık, ödeme, telekom ve güvenli iletişim ürünlerinde mobil mimari ve sürüm kararları.",
     tech: "Teknolojiler",
     showDetails: "Ayrıntıları göster",
     products: "Ürünler ve bağlantılar",
@@ -100,9 +100,9 @@ export const tr: UiStrings = {
   about: {
     title: "Hakkımda",
     paragraphs: [
-      "İstanbul’da yaşayan bir mobil yazılım mühendisiyim. Bankacılık, ödeme, telekom ve güvenli iletişim ürünlerinde çalıştım. Flutter ile 1,5 yıl ticari deneyimim var. Kişisel Flutter çalışmalarım 3 yıllık bir dönemi kapsıyor.",
-      "iOS uygulamalarında Swift, UIKit, Objective-C ve WebRTC kullandım. AMVG’de Carrefour’un Android uygulamasını Java ile geliştirdim. Triodor’da Java ve JNI ile Android özelliklerini Qt/QML uygulamalarına entegre ettim. Kişisel projelerimde SwiftUI, SwiftData, Swift Concurrency, Jetpack Compose ve React kullanıyorum.",
-      "Mobil ekiplere liderlik yaptım, geliştiricilere mentorluk verdim, derleme ve yayın süreçlerini otomatikleştirdim. Cursor ve Codex ile çalışırken değişiklikleri sınırlı tutuyor, kodu inceliyor ve sonucu testlerle doğruluyorum.",
+      "Kullanıcının sorununu çözen en küçük sürümle başlarım. Uygulamanın nerede yavaşladığını ölçer, temel bir akış tehlikeye girdiğinde ölçek ve performans çalışmalarına öncelik veririm. Kişisel telemetri demomda 60 Hz’lik veri akışını native kodda birleştiriyor ve arayüzün iş yükünü azaltmak için ekranı varsayılan olarak saniyede 4 kez güncelliyorum.",
+      "Örneğin, taslakları ve çevrimdışı okumayı cihazda tutar, paylaşılan hesap durumunu ve ödeme onayını sunucuya bırakırdım. Bir raporlama uygulamasında misafirlerin örnek raporları incelemesine izin verir, rapor kaydetmek için giriş ister, zamanlanmış gönderimi abonelere sunardım.",
+      "Flutter ile 1,5 yıl ticari deneyimim var. Kişisel Flutter çalışmalarım 3 yıllık bir dönemi kapsıyor.",
     ],
     location: "Konum",
     arrangements: "Çalışma düzeni",

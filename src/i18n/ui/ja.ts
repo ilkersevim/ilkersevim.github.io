@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const ja: UiStrings = {
   meta: {
     title: "İlker Sevim | シニアモバイルエンジニア – Flutter・iOS・Qt",
-    description: "10年以上の経験を持つシニアモバイルエンジニア。Flutter、ネイティブ iOS、Qt/QML、スケーラブルなアプリ設計。イスタンブール在住、リモート歓迎。",
+    description: "モバイル開発歴 10 年以上のシニアモバイルエンジニア。Flutter、ネイティブ iOS、アプリ設計。イスタンブール在住、リモート勤務可。",
     ogLocale: "ja_JP",
   },
   a11y: {
@@ -46,7 +46,7 @@ export const ja: UiStrings = {
   },
   experience: {
     title: "職務経歴",
-    lead: "金融、決済、通信、セキュアコミュニケーション分野のモバイル開発。新しい順に掲載しています。",
+    lead: "銀行、決済、通信、安全なコミュニケーション分野でのアプリ設計とリリースの判断。",
     tech: "技術",
     showDetails: "詳細を表示",
     products: "プロダクトとリンク",
@@ -100,9 +100,9 @@ export const ja: UiStrings = {
   about: {
     title: "自己紹介と学歴",
     paragraphs: [
-      "イスタンブール在住のモバイルエンジニアです。銀行、決済、通信、安全なコミュニケーション分野で働いてきました。Flutter の商用開発経験は 1.5 年です。個人での Flutter 開発は 3 年間にわたります。",
-      "Swift、UIKit、Objective-C、WebRTC を使った iOS アプリの開発経験があります。AMVG では Carrefour の Android アプリを Java で開発し、Triodor では Java と JNI を使って Qt/QML アプリに Android の機能を組み込みました。個人プロジェクトでは SwiftUI、SwiftData、Swift Concurrency、Jetpack Compose、React を使っています。",
-      "モバイルチームのリード、メンタリング、ビルド・リリースの自動化を経験しました。Cursor と Codex を使う際も変更範囲を絞り、コードをレビューし、テストで結果を検証します。",
+      "ユーザーの課題を解決できる最小限の構成でリリースします。アプリのどこが遅いかを計測し、主要な操作に影響が出る場合は性能改善や利用規模の拡大への対応を優先します。個人制作のテレメトリデモでは、60 Hz のデータをネイティブコードで集約し、UI の負荷を抑えるために表示の更新を初期設定で毎秒 4 回にしています。",
+      "例えば、下書きやオフラインでの閲覧は端末側で扱い、端末間で共有するアカウントの状態や決済の確定はサーバーに任せます。レポートアプリなら、ゲストでもサンプルを閲覧でき、レポートを保存する際はログインが必要、定期配信は加入者向けという設計にします。",
+      "Flutter の商用開発経験は 1.5 年です。個人での Flutter 開発は 3 年間にわたります。",
     ],
     location: "所在地",
     arrangements: "勤務形態",

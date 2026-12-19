@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const en: UiStrings = {
   meta: {
     title: "İlker Sevim | Senior Mobile Engineer – Flutter, iOS & Qt",
-    description: "Senior Mobile Engineer with 10+ years in mobile development. Flutter, native iOS, Qt/QML and scalable app architecture. Based in Istanbul, open to remote roles.",
+    description: "Senior Mobile Engineer with 10+ years in mobile development, focused on Flutter, native iOS and mobile architecture. Based in Istanbul, open to remote roles.",
     ogLocale: "en_US",
   },
   a11y: {
@@ -46,7 +46,7 @@ export const en: UiStrings = {
   },
   experience: {
     title: "Professional experience",
-    lead: "Mobile engineering across banking, payments, telecommunications and secure communications, in reverse chronological order.",
+    lead: "Mobile architecture and release decisions from banking, payments, telecom and secure communications.",
     tech: "Technologies",
     showDetails: "Show details",
     products: "Products & links",
@@ -100,9 +100,9 @@ export const en: UiStrings = {
   about: {
     title: "About & education",
     paragraphs: [
-      "I am a mobile engineer in Istanbul, with professional experience in banking, payments, telecom and secure communications. I have 1.5 years of commercial Flutter experience. My personal Flutter work spans 3 years.",
-      "I’ve built iOS apps with Swift, UIKit, Objective-C and WebRTC. At AMVG I developed the Carrefour Android app in Java. At Triodor I integrated Android features into Qt/QML apps using Java and JNI. My personal projects explore SwiftUI, SwiftData, Swift Concurrency, Jetpack Compose and React.",
-      "I have led mobile development, mentored engineers and automated builds and releases. With Cursor and Codex, I keep changes scoped, review the code and verify the result with tests.",
+      "I start with the smallest release that solves the user’s problem. I measure where the app slows down and prioritize scale or performance work when a core flow is at risk. In a personal telemetry demo, I aggregate a 60 Hz stream in native code and update the display 4 times a second by default to limit UI work.",
+      "For example, I’d keep drafts and offline reads on the device and rely on the server for shared account state and payment confirmation. In a reporting app, I’d let guests explore sample reports, ask users to sign in to save a report, and reserve scheduled delivery for subscribers.",
+      "I have 1.5 years of commercial Flutter experience and 3 years of personal Flutter work.",
     ],
     location: "Location",
     arrangements: "Working arrangements",
