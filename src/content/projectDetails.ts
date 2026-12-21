@@ -8,7 +8,7 @@ export type ProjectDetails = {
   verification: string
 }
 
-type Details = Record<ProjectId, ProjectDetails>
+type Details = Partial<Record<ProjectId, ProjectDetails>>
 
 /** English write-ups; locales without a translation fall back to these. */
 export const detailsEn: Details = {

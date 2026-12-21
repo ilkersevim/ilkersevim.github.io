@@ -55,8 +55,9 @@ export const ja: UiStrings = {
   },
   work: {
     title: "注目のプロジェクト",
-    lead: "モバイルソフトウェアの設計・実装・検証の進め方を示す個人ポートフォリオです。各プロジェクトにライブデモまたはソースがあり、「技術詳細」にエンジニアリングの解説があります。",
+    lead: "モバイルソフトウェアの設計・実装・検証の進め方を示す個人ポートフォリオです。",
     liveDemo: "ライブデモ",
+    play: "ゲームをプレイ",
     github: "GitHub",
     technicalDetails: "技術詳細",
     problem: "問題",
@@ -67,6 +68,8 @@ export const ja: UiStrings = {
     related: "関連する検証",
     detailsNote: "技術詳細は英語です。",
     links: {
+      gameAbout: "ゲームについて",
+      liveVersion: "公開バージョン",
       review: "レビュー手順",
       mac: "macOS デモ",
       companions: "watchOS / tvOS デモ",

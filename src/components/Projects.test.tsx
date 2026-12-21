@@ -15,20 +15,38 @@ describe('Projects', () => {
       'flutter',
       'apple',
       'android',
+      'hatirla',
       'react',
     ])
     for (const project of projects) {
       const card = screen
         .getByRole('heading', { level: 3, name: project.title })
         .closest('article') as HTMLElement
-      const summary = within(card).getByText('Technical Details')
-      expect(summary.tagName).toBe('SUMMARY')
-      const details = summary.closest('details') as HTMLElement
+      const summary = within(card).queryByText('Technical Details')
+      if (project.details) expect(summary?.tagName).toBe('SUMMARY')
+      const details = summary?.closest('details')
       const visibleLinks = within(card)
         .getAllByRole('link')
-        .filter((link) => !details.contains(link))
-      expect(visibleLinks.length + 1).toBeLessThanOrEqual(3)
+        .filter((link) => !details?.contains(link))
+      const screenshot = within(card).queryByRole('button')
+      expect(visibleLinks.length + Number(Boolean(screenshot))).toBeLessThanOrEqual(3)
     }
+  })
+
+  it.each([
+    ['en', 'İlker Sevim, sole creator and developer', 'about.html'],
+    ['tr', 'İlker Sevim, tek yaratıcı ve geliştirici', 'oyun-hakkinda.html'],
+    ['ar', 'صانع اللعبة ومطوّرها الوحيد', 'about.html'],
+  ] as const)('renders the HATIRLA credit and public links in %s', (locale, credit, aboutPath) => {
+    localStorage.setItem(LOCALE_STORAGE_KEY, locale)
+    renderWithProviders(createElement(Projects))
+    const card = within(screen.getByRole('article', { name: 'HATIRLA · Kâğıttan Deniz' }))
+    const { work } = getMessages(locale)
+    expect(card.getByText((text) => text.includes(credit))).toBeVisible()
+    expect(card.getByText(work.play)).toHaveAttribute('href', 'https://hatirla-game.web.app/')
+    expect(card.getByText(work.links.gameAbout)).toHaveAttribute('href', `https://hatirla-game.web.app/${aboutPath}`)
+    expect(card.getByText(`${work.links.liveVersion} · 0.1.21+22`)).toHaveAttribute('href', 'https://hatirla-game.web.app/version.json')
+    expect(card.getAllByRole('link')).toHaveLength(3)
   })
 
   it('leads with a real Flutter app screenshot, not the counter demo', () => {

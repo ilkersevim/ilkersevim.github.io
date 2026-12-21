@@ -55,8 +55,9 @@ export const it: UiStrings = {
   },
   work: {
     title: "Progetti in evidenza",
-    lead: "Progetti di portfolio personali che mostrano come progetto, sviluppo e verifico software mobile. Ognuno offre una demo o il codice sorgente e una nota di ingegneria in Dettagli tecnici.",
+    lead: "Progetti di portfolio personali che mostrano come progetto, sviluppo e verifico software mobile.",
     liveDemo: "Demo live",
+    play: "Gioca",
     github: "GitHub",
     technicalDetails: "Dettagli tecnici",
     problem: "Problema",
@@ -67,6 +68,8 @@ export const it: UiStrings = {
     related: "Studio correlato",
     detailsNote: "I dettagli tecnici sono in inglese.",
     links: {
+      gameAbout: "Informazioni sul gioco",
+      liveVersion: "Versione pubblicata",
       review: "Percorso di revisione",
       mac: "Demo macOS",
       companions: "Demo watchOS / tvOS",

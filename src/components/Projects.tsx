@@ -5,9 +5,43 @@ import { Arrow } from './Arrow'
 import { ExternalLink } from './ExternalLink'
 import { ScreenshotButton } from './ScreenshotButton'
 
-function TechnicalDetails({ project }: { project: Project }) {
+function ProjectLinks({ project }: { project: Project }) {
+  const { t } = useLocale()
+  return (
+    <ul className={styles.links}>
+      {project.links.map((link) => (
+        <li key={link.href}>
+          <ExternalLink
+            href={link.href}
+            className="text-link"
+            label={t.a11y.projectLink(project.title, link.label)}
+          >
+            {link.label}
+            <Arrow />
+          </ExternalLink>
+        </li>
+      ))}
+      {project.related ? (
+        <li>
+          <ExternalLink
+            href={project.related.href}
+            className="text-link"
+            label={t.a11y.projectLink(project.title, project.related.label)}
+          >
+            {t.work.related}: {project.related.label}
+            <Arrow />
+          </ExternalLink>
+        </li>
+      ) : null}
+    </ul>
+  )
+}
+
+function ProjectReferences({ project }: { project: Project }) {
   const { t, locale } = useLocale()
   const { work } = t
+  if (!project.details) return <ProjectLinks project={project} />
+
   const sections = [
     [work.problem, project.details.problem],
     [work.decision, project.details.decision],
@@ -35,32 +69,7 @@ function TechnicalDetails({ project }: { project: Project }) {
             </p>
           </section>
         ))}
-        <ul className={styles.links}>
-          {project.links.map((link) => (
-            <li key={link.href}>
-              <ExternalLink
-                href={link.href}
-                className="text-link"
-                label={t.a11y.projectLink(project.title, link.label)}
-              >
-                {link.label}
-                <Arrow />
-              </ExternalLink>
-            </li>
-          ))}
-          {project.related ? (
-            <li>
-              <ExternalLink
-                href={project.related.href}
-                className="text-link"
-                label={t.a11y.projectLink(project.title, project.related.label)}
-              >
-                {work.related}: {project.related.label}
-                <Arrow />
-              </ExternalLink>
-            </li>
-          ) : null}
-        </ul>
+        <ProjectLinks project={project} />
       </div>
     </details>
   )
@@ -83,9 +92,11 @@ export function Projects() {
                 className={styles.card}
                 aria-labelledby={`project-${project.id}`}
               >
-                <div className={styles.media}>
-                  <ScreenshotButton image={project.image} />
-                </div>
+                {project.image ? (
+                  <div className={styles.media}>
+                    <ScreenshotButton image={project.image} />
+                  </div>
+                ) : null}
                 <div className={styles.copy}>
                   <h3 id={`project-${project.id}`}>{project.title}</h3>
                   <p className={styles.description}>{project.summary}</p>
@@ -97,25 +108,27 @@ export function Projects() {
                   <div className={styles.actions}>
                     {project.actions.demo ? (
                       <ExternalLink
-                        href={project.actions.demo}
+                        href={project.actions.demo.href}
                         className="btn btn--primary"
-                        label={t.a11y.projectLink(project.title, t.work.liveDemo)}
+                        label={t.a11y.projectLink(project.title, project.actions.demo.label)}
                       >
-                        {t.work.liveDemo}
+                        {project.actions.demo.label}
                       </ExternalLink>
                     ) : null}
-                    <ExternalLink
-                      href={project.actions.github}
-                      className="btn btn--outline"
-                      label={t.a11y.projectLink(project.title, t.work.github)}
-                    >
-                      {t.work.github}
-                    </ExternalLink>
+                    {project.actions.github ? (
+                      <ExternalLink
+                        href={project.actions.github}
+                        className="btn btn--outline"
+                        label={t.a11y.projectLink(project.title, t.work.github)}
+                      >
+                        {t.work.github}
+                      </ExternalLink>
+                    ) : null}
                   </div>
                   {project.demoPath ? (
                     <p className={styles.demoPath}>{project.demoPath}</p>
                   ) : null}
-                  <TechnicalDetails project={project} />
+                  <ProjectReferences project={project} />
                 </div>
               </article>
             </li>

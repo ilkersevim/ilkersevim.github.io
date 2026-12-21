@@ -55,8 +55,9 @@ export const de: UiStrings = {
   },
   work: {
     title: "Ausgewählte Projekte",
-    lead: "Persönliche Portfolio-Projekte, die zeigen, wie ich mobile Software entwerfe, baue und verifiziere. Jedes bietet eine Live-Demo oder den Quellcode sowie einen Engineering-Beitrag unter „Technische Details“.",
+    lead: "Persönliche Portfolio-Projekte, die zeigen, wie ich mobile Software entwerfe, baue und verifiziere.",
     liveDemo: "Live-Demo",
+    play: "Spiel starten",
     github: "GitHub",
     technicalDetails: "Technische Details",
     problem: "Problem",
@@ -67,6 +68,8 @@ export const de: UiStrings = {
     related: "Verwandte Studie",
     detailsNote: "Die technischen Details sind auf Englisch.",
     links: {
+      gameAbout: "Über das Spiel",
+      liveVersion: "Veröffentlichte Version",
       review: "Reviewer-Pfad",
       mac: "macOS-Demo",
       companions: "watchOS-/tvOS-Demos",

@@ -55,8 +55,9 @@ export const ar: UiStrings = {
   },
   work: {
     title: "مشاريع مختارة",
-    lead: "مشاريع شخصية ضمن ملف أعمالي توضح كيف أصمم برمجيات الجوال وأبنيها وأتحقق منها. لكل مشروع عرض مباشر أو مصدر، مع مذكرة هندسية ضمن التفاصيل التقنية.",
+    lead: "مشاريع شخصية ضمن ملف أعمالي توضح كيف أصمم برمجيات الجوال وأبنيها وأتحقق منها.",
     liveDemo: "عرض مباشر",
+    play: "العب الآن",
     github: "GitHub",
     technicalDetails: "التفاصيل التقنية",
     problem: "المشكلة",
@@ -67,6 +68,8 @@ export const ar: UiStrings = {
     related: "دراسة ذات صلة",
     detailsNote: "التفاصيل التقنية مكتوبة بالإنجليزية.",
     links: {
+      gameAbout: "عن اللعبة",
+      liveVersion: "الإصدار المنشور",
       review: "مسار المراجعة",
       mac: "عرض macOS",
       companions: "عروض watchOS / tvOS",

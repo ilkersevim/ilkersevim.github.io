@@ -55,8 +55,9 @@ export const zh: UiStrings = {
   },
   work: {
     title: "精选项目",
-    lead: "展示我如何设计、构建和验证移动软件的个人作品集项目。每个项目都有在线演示或源码，并在“技术详情”中附有工程说明。",
+    lead: "展示我如何设计、构建和验证移动软件的个人作品集项目。",
     liveDemo: "在线演示",
+    play: "开始游戏",
     github: "GitHub",
     technicalDetails: "技术详情",
     problem: "问题",
@@ -67,6 +68,8 @@ export const zh: UiStrings = {
     related: "相关研究",
     detailsNote: "技术详情为英文。",
     links: {
+      gameAbout: "关于游戏",
+      liveVersion: "已发布版本",
       review: "评审路径",
       mac: "macOS 演示",
       companions: "watchOS / tvOS 演示",

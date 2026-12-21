@@ -15,6 +15,8 @@ export type WorkLinkKey =
   | 'qa'
   | 'comparison'
   | 'counter'
+  | 'gameAbout'
+  | 'liveVersion'
 
 /** Interface strings shared by every locale; long-form content lives in `src/content`. */
 export type UiStrings = {
@@ -70,6 +72,7 @@ export type UiStrings = {
     title: string
     lead: string
     liveDemo: string
+    play: string
     github: string
     technicalDetails: string
     problem: string

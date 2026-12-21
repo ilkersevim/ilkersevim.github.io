@@ -55,8 +55,9 @@ export const es: UiStrings = {
   },
   work: {
     title: "Proyectos destacados",
-    lead: "Proyectos personales de portafolio que muestran cómo diseño, construyo y verifico software móvil. Cada uno incluye una demo o el código fuente y una nota de ingeniería en Detalles técnicos.",
+    lead: "Proyectos personales de portafolio que muestran cómo diseño, construyo y verifico software móvil.",
     liveDemo: "Demo en vivo",
+    play: "Jugar",
     github: "GitHub",
     technicalDetails: "Detalles técnicos",
     problem: "Problema",
@@ -67,6 +68,8 @@ export const es: UiStrings = {
     related: "Estudio relacionado",
     detailsNote: "Los detalles técnicos están en inglés.",
     links: {
+      gameAbout: "Acerca del juego",
+      liveVersion: "Versión publicada",
       review: "Ruta de revisión",
       mac: "Demo macOS",
       companions: "Demos watchOS / tvOS",

@@ -55,8 +55,9 @@ export const tr: UiStrings = {
   },
   work: {
     title: "Öne çıkan projeler",
-    lead: "Mobil yazılımı nasıl tasarladığımı, geliştirdiğimi ve doğruladığımı gösteren kişisel portfolyo projeleri. Her birinde canlı demo veya kaynak kod ile Teknik Detaylar altında bir mühendislik notu bulunur.",
+    lead: "Mobil yazılımı nasıl tasarladığımı, geliştirdiğimi ve doğruladığımı gösteren kişisel portfolyo projeleri.",
     liveDemo: "Canlı Demo",
+    play: "Oyunu oyna",
     github: "GitHub",
     technicalDetails: "Teknik Detaylar",
     problem: "Sorun",
@@ -67,6 +68,8 @@ export const tr: UiStrings = {
     related: "İlgili çalışma",
     detailsNote: "",
     links: {
+      gameAbout: "Oyun hakkında",
+      liveVersion: "Canlı sürüm",
       review: "İnceleme yolu",
       mac: "macOS demosu",
       companions: "watchOS / tvOS demoları",

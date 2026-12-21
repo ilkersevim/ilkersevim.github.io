@@ -35,7 +35,7 @@ function compose(locale: Locale): Messages {
       entries: buildExperience(locale, strings.experience),
     },
     profile: profileCopy[locale],
-    projects: buildProjects(locale, strings.work.links),
+    projects: buildProjects(locale, strings.work),
     packages: { ...strings.packages, items: buildPackages(locale) },
     skills: { ...strings.skills, groups: buildSkillGroups(locale) },
   }
