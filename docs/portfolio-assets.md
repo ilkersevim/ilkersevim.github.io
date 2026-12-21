@@ -21,16 +21,16 @@ The filenames below identify the verified Apple Pages exports. Sizes and hashes 
 
 | Supplied file | Public download | Pages | Bytes |
 | --- | --- | --- | --- |
-| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,985,938 |
-| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,985,788 |
+| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,985,944 |
+| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,985,790 |
 
-Both CVs list Işık University (2006–2011) and Maltepe University (2012–2014). They describe why Inventiv kept separate native apps and identify overlapping API versions as a proposal. The personal telemetry demo documents a 60 Hz input stream and a default display update rate of 4 times per second. Both exports retain three portrait pages and the previous 61 URI links. Each adds one link to the HATIRLA game.
+Both CVs list Işık University (2006–2011) and Maltepe University (2012–2014). They describe why Inventiv kept separate native apps and identify overlapping API versions as a proposal. The personal telemetry demo documents a 60 Hz input stream and a default display update rate of 4 times per second. Both exports retain three portrait pages and the previous 61 URI links. Each adds one link to the HATIRLA game. The HATIRLA hyperlink uses the same text colour as the other project links.
 
 Check both download links against these SHA-256 hashes after building the site.
 
 ```text
-fcab5327245679cc008a791e185514538858f929af873cbc697b9adfb45520ae  public/cv/ilker-sevim-flutter.pdf
-28c1598b0b392d67505bd65f3372b4007314014ae5016b92aa73d2c1ebe4f56d  public/cv/ilker-sevim-ios.pdf
+9c9ec690eff68d6494d8c2949923b785d1061b46696f34d6608758bf2587abb5  public/cv/ilker-sevim-flutter.pdf
+65465141fa4490cdc631b34391ff18375d4ca5305c038b774be6315ac12a5960  public/cv/ilker-sevim-ios.pdf
 ```
 
 Professional Android experience includes Java at AMVG, Java/JNI at Triodor and Kotlin platform integrations in Flutter. The Jetpack Compose demo and React projects are personal work. The site reports 1.5 years of commercial Flutter experience and 3 years of personal Flutter development separately.
