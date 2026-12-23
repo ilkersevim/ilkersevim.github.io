@@ -115,6 +115,15 @@ export function Projects() {
                         {project.actions.demo.label}
                       </ExternalLink>
                     ) : null}
+                    {project.actions.store ? (
+                      <ExternalLink
+                        href={project.actions.store.href}
+                        className="btn btn--outline"
+                        label={t.a11y.projectLink(project.title, project.actions.store.label)}
+                      >
+                        {project.actions.store.label}
+                      </ExternalLink>
+                    ) : null}
                     {project.actions.github ? (
                       <ExternalLink
                         href={project.actions.github}

@@ -9,7 +9,7 @@ export type ProjectCopy = {
   imageAlt: string
 }
 
-const hatirlaTitle = "HATIRLA · Kâğıttan Deniz"
+const hatirlaTitle = "HATIRLA · Kâğıttan Hayatlar"
 
 export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
   en: {

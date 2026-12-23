@@ -27,6 +27,7 @@ const catalog: Record<
     image?: { src: string; width: number; height: number }
     demo: string | null
     demoLabel?: 'play'
+    store?: string
     github?: string
     links: Reference[]
     related?: Reference
@@ -88,9 +89,10 @@ const catalog: Record<
     tags: ['Flutter Web', 'Dart', 'BLoC / Cubit', 'Firebase Hosting'],
     demo: hatirla,
     demoLabel: 'play',
+    store: 'https://play.google.com/store/apps/details?id=com.ilkersevim.hatirla',
     links: [
       { label: 'gameAbout', href: `${hatirla}about.html`, hrefTr: `${hatirla}oyun-hakkinda.html` },
-      { label: 'liveVersion', href: `${hatirla}version.json`, suffix: '0.1.21+22' },
+      { label: 'liveVersion', href: `${hatirla}version.json`, suffix: '0.1.24+25' },
     ],
   },
   react: {
@@ -132,6 +134,7 @@ export function buildProjects(
       image: entry.image ? { ...entry.image, alt: copy.imageAlt } : null,
       actions: {
         demo: entry.demo ? { href: entry.demo, label: work[entry.demoLabel ?? 'liveDemo'] } : null,
+        store: entry.store ? { href: entry.store, label: 'Google Play' } : null,
         github: entry.github ?? null,
       },
       details: details[id] ?? null,

@@ -12,7 +12,7 @@ export type Project = {
   /** Path to the showcased screen inside the live demo; may be empty. */
   demoPath: string
   image: { src: string; width: number; height: number; alt: string } | null
-  actions: { demo: ProjectLink | null; github: string | null }
+  actions: { demo: ProjectLink | null; store: ProjectLink | null; github: string | null }
   details: ProjectDetails | null
   /** Language of `details`; differs from the page locale when untranslated. */
   detailsLang: Locale

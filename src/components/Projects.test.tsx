@@ -4,11 +4,11 @@ import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { Projects } from './Projects'
 import { getMessages } from '../i18n/messages'
-import { LOCALE_STORAGE_KEY } from '../i18n/locale'
+import { LOCALES, LOCALE_STORAGE_KEY } from '../i18n/locale'
 import { renderWithProviders } from '../test/render'
 
 describe('Projects', () => {
-  it('keeps platform order and at most three visible actions per card', () => {
+  it('keeps platform order and the visible action limit for each card', () => {
     renderWithProviders(createElement(Projects))
     const { projects } = getMessages('en')
     expect(projects.map((project) => project.id)).toEqual([
@@ -29,7 +29,8 @@ describe('Projects', () => {
         .getAllByRole('link')
         .filter((link) => !details?.contains(link))
       const screenshot = within(card).queryByRole('button')
-      expect(visibleLinks.length + Number(Boolean(screenshot))).toBeLessThanOrEqual(3)
+      const actionLimit = project.id === 'hatirla' ? 4 : 3
+      expect(visibleLinks.length + Number(Boolean(screenshot))).toBeLessThanOrEqual(actionLimit)
     }
   })
 
@@ -40,13 +41,27 @@ describe('Projects', () => {
   ] as const)('renders the HATIRLA credit and public links in %s', (locale, credit, aboutPath) => {
     localStorage.setItem(LOCALE_STORAGE_KEY, locale)
     renderWithProviders(createElement(Projects))
-    const card = within(screen.getByRole('article', { name: 'HATIRLA · Kâğıttan Deniz' }))
+    const card = within(screen.getByRole('article', { name: 'HATIRLA · Kâğıttan Hayatlar' }))
     const { work } = getMessages(locale)
     expect(card.getByText((text) => text.includes(credit))).toBeVisible()
     expect(card.getByText(work.play)).toHaveAttribute('href', 'https://hatirla-game.web.app/')
     expect(card.getByText(work.links.gameAbout)).toHaveAttribute('href', `https://hatirla-game.web.app/${aboutPath}`)
-    expect(card.getByText(`${work.links.liveVersion} · 0.1.21+22`)).toHaveAttribute('href', 'https://hatirla-game.web.app/version.json')
-    expect(card.getAllByRole('link')).toHaveLength(3)
+    expect(card.getByText(`${work.links.liveVersion} · 0.1.24+25`)).toHaveAttribute('href', 'https://hatirla-game.web.app/version.json')
+    expect(card.getAllByRole('link')).toHaveLength(4)
+  })
+
+  it.each(LOCALES)('puts Google Play beside the browser action in %s', (locale) => {
+    localStorage.setItem(LOCALE_STORAGE_KEY, locale)
+    renderWithProviders(createElement(Projects))
+    const card = within(screen.getByRole('article', { name: 'HATIRLA · Kâğıttan Hayatlar' }))
+    const browser = card.getByText(getMessages(locale).work.play)
+    const store = card.getByRole('link', { name: /Google Play/ })
+    expect(store).toHaveAttribute('href', 'https://play.google.com/store/apps/details?id=com.ilkersevim.hatirla')
+    expect(store).toHaveClass('btn', 'btn--outline')
+    expect(store).toHaveAttribute('target', '_blank')
+    expect(store).toHaveAttribute('rel', 'noopener noreferrer')
+    expect(browser.nextElementSibling).toBe(store)
+    expect(card.queryByText('GitHub')).toBeNull()
   })
 
   it('leads with a real Flutter app screenshot, not the counter demo', () => {
