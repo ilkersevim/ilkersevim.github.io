@@ -86,6 +86,7 @@ export const ar: UiStrings = {
       qa: "تحقق المتصفح",
       comparison: "مقارنة Flutter · SwiftUI · Compose",
       counter: "مثال العدّاد (طابور دون اتصال)",
+      chatIntegration: "وثائق دمج المحادثة",
     },
   },
   packages: {

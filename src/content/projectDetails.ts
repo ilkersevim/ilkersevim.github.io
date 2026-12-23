@@ -18,7 +18,7 @@ export const detailsEn: Details = {
     decision:
       'Keep pending local intent on top of remote state until it is acknowledged or rejected, serialize online and replayed writes per viewer, and re-read the queue at the decision point instead of trusting a stale snapshot.',
     implementation:
-      'A local operation queue in the data layer applies writes in order per viewer, and the repository returns the exact remaining pending posts after each dispatch so the UI shows accurate sync status. The earlier offline counter remains in the repository as the minimal example of the same queue-replay pattern.',
+      'A local operation queue in the data layer applies writes in order per viewer, and the repository returns the exact remaining pending posts after each dispatch so the UI shows accurate sync status. The earlier offline counter remains in the repository as the minimal example of the same queue-replay pattern. I also integrated Hugging Face chat inference into this personal Flutter project through a Supabase Edge Function.',
     regression:
       'A delayed-response test queues a like while offline, reconnects, issues an unlike while the queued dispatch is in flight (simulated latency), and asserts that the user’s latest unlike wins.',
     verification:
@@ -69,7 +69,7 @@ export const detailsTr: Details = {
     decision:
       'Bekleyen yerel niyeti, onaylanana veya reddedilene kadar uzak durumun üzerinde tut; çevrimiçi ve yeniden oynatılan yazmaları kullanıcı bazında sıraya al; karar anında eski bir anlık görüntüye güvenmek yerine kuyruğu yeniden oku.',
     implementation:
-      'Veri katmanındaki yerel işlem kuyruğu yazmaları kullanıcı bazında sırayla uygular; repository her gönderimden sonra kalan bekleyen gönderileri tam olarak döndürür, böylece arayüz doğru senkronizasyon durumunu gösterir. Önceki çevrimdışı sayaç, aynı kuyruk yeniden oynatma deseninin en küçük örneği olarak depoda durur.',
+      'Veri katmanındaki yerel işlem kuyruğu yazmaları kullanıcı bazında sırayla uygular; repository her gönderimden sonra kalan bekleyen gönderileri tam olarak döndürür, böylece arayüz doğru senkronizasyon durumunu gösterir. Önceki çevrimdışı sayaç, aynı kuyruk yeniden oynatma deseninin en küçük örneği olarak depoda durur. Bu kişisel Flutter projesine ayrıca bir Supabase Edge Function üzerinden Hugging Face ile sohbet yanıtı üretimini entegre ettim.',
     regression:
       'Gecikmeli yanıt testi, çevrimdışıyken bir beğeniyi kuyruğa alır, yeniden bağlanır, kuyruktaki gönderim sürerken (simüle gecikme) beğeniyi geri alır ve kullanıcının son tercihinin kazandığını doğrular.',
     verification:

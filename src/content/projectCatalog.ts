@@ -49,6 +49,7 @@ const catalog: Record<
       { label: 'delayed', href: `${flutter}/blob/${flutterTestCommit}/apps/mobile/test/features/social_feed_demo/data/offline_first_social_feed_repository_test.dart#L244` },
       { label: 'run', suffix: '2026-10-09', href: `${flutter}/actions/runs/37902949216/job/113729610021` },
       { label: 'counter', href: `${flutter}/blob/main/docs/EVIDENCE.md#1-offline-first-counter-local-persistence-and-queue-replay` },
+      { label: 'chatIntegration', href: `${flutter}/blob/main/supabase/README.md#chat--hugging-face-proxy-chat-complete` },
       { label: 'store', href: 'https://play.google.com/store/apps/details?id=com.ilkersevim.blocflutter' },
     ],
     related: { label: 'comparison', href: 'https://github.com/redjadet/iOS_Android_Flutter_Comparison' },

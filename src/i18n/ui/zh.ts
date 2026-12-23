@@ -86,6 +86,7 @@ export const zh: UiStrings = {
       qa: "浏览器验证",
       comparison: "Flutter · SwiftUI · Compose 对比",
       counter: "计数器示例（离线队列）",
+      chatIntegration: "聊天集成文档",
     },
   },
   packages: {

@@ -86,6 +86,7 @@ export const es: UiStrings = {
       qa: "Validación del navegador",
       comparison: "Comparativa Flutter · SwiftUI · Compose",
       counter: "Ejemplo del contador (cola offline)",
+      chatIntegration: "Documentación de la integración del chat",
     },
   },
   packages: {

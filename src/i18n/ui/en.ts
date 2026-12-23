@@ -86,6 +86,7 @@ export const en: UiStrings = {
       qa: "Browser validation",
       comparison: "Flutter · SwiftUI · Compose comparison",
       counter: "Counter example (offline queue)",
+      chatIntegration: "Chat integration documentation",
     },
   },
   packages: {

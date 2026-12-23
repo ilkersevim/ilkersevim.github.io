@@ -15,6 +15,7 @@ export type WorkLinkKey =
   | 'qa'
   | 'comparison'
   | 'counter'
+  | 'chatIntegration'
   | 'gameAbout'
   | 'liveVersion'
 

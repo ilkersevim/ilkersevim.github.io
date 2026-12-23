@@ -86,6 +86,7 @@ export const tr: UiStrings = {
       qa: "Tarayıcı doğrulaması",
       comparison: "Flutter · SwiftUI · Compose karşılaştırması",
       counter: "Sayaç örneği (çevrimdışı kuyruk)",
+      chatIntegration: "Sohbet entegrasyonu belgeleri",
     },
   },
   packages: {
