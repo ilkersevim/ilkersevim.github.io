@@ -29,7 +29,7 @@ describe('Projects', () => {
         .getAllByRole('link')
         .filter((link) => !details?.contains(link))
       const screenshot = within(card).queryByRole('button')
-      const actionLimit = project.id === 'hatirla' ? 5 : 3
+      const actionLimit = project.id === 'hatirla' ? 6 : 3
       expect(visibleLinks.length + Number(Boolean(screenshot))).toBeLessThanOrEqual(actionLimit)
     }
   })
@@ -50,11 +50,16 @@ describe('Projects', () => {
     expect(card.getAllByRole('link')).toHaveLength(5)
   })
 
-  it.each(LOCALES)('puts both stores beside the browser action in %s', (locale) => {
+  it.each(LOCALES)('renders the HATIRLA screenshot and both store actions in %s', (locale) => {
     localStorage.setItem(LOCALE_STORAGE_KEY, locale)
     renderWithProviders(createElement(Projects))
     const card = within(screen.getByRole('article', { name: 'HATIRLA · Kâğıttan Hayatlar' }))
-    const browser = card.getByText(getMessages(locale).work.play)
+    const { a11y, projects, work } = getMessages(locale)
+    const imageAlt = projects.find((project) => project.id === 'hatirla')?.image?.alt ?? ''
+    expect(imageAlt.trim()).not.toBe('')
+    const screenshot = card.getByRole('button', { name: a11y.enlargeImage(imageAlt) })
+    expect(screenshot.querySelector('img')).toHaveAttribute('src', '/projects/hatirla-cover.webp')
+    const browser = card.getByText(work.play)
     const googlePlay = card.getByRole('link', { name: /Google Play/ })
     const uptodown = card.getByRole('link', { name: /Uptodown/ })
     expect(googlePlay).toHaveAttribute('href', 'https://play.google.com/store/apps/details?id=com.ilkersevim.hatirla')

@@ -35,7 +35,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim, sole creator and developer. This independent personal project is a free interactive story set around Lake İznik, where choices connect two lifetimes. Play in Turkish or English on mobile or desktop browsers without an account. A full playthrough has 34 choices. The story branches, and the Memories menu lets you revisit earlier choices. Progress saves in the browser so you can continue offline.",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "HATIRLA title screen with a paper boat on a moonlit lake.",
     },
     react: {
       title: "React website · personal project",
@@ -67,7 +67,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim, tek yaratıcı ve geliştirici. Bu kişisel ve bağımsız proje, İznik Gölü çevresinde geçen ve seçimlerin iki ömrü birbirine bağladığı ücretsiz bir interaktif hikâye oyunu. Mobil ve masaüstü tarayıcılarda, hesap açmadan Türkçe veya İngilizce oynanabilir. Bir tam tur 34 seçim içerir. Dallanan hikâyede Anılar menüsünden önceki seçimlere dönebilirsin. İlerleme tarayıcıya kaydedilir ve çevrimdışı devam edebilirsin.",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "HATIRLA’nın açılış ekranı. Ay ışığında gölde bir kâğıt kayık.",
     },
     react: {
       title: "React web sitesi · kişisel proje",
@@ -99,7 +99,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim, seul créateur et développeur. Ce projet personnel indépendant est un récit interactif gratuit situé autour du lac d’İznik, où les choix relient deux vies. Jouez en turc ou en anglais, sans compte, dans un navigateur sur mobile ou ordinateur. Une partie complète compte 34 choix. Le récit se ramifie et le menu Souvenirs permet de revenir aux choix précédents. La progression est enregistrée dans le navigateur et vous pouvez reprendre hors ligne.",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "Écran titre de HATIRLA avec un bateau en papier sur un lac au clair de lune.",
     },
     react: {
       title: "Site React · projet personnel",
@@ -131,7 +131,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim, único creador y desarrollador. Este proyecto personal e independiente es una historia interactiva gratuita ambientada en torno al lago de İznik, donde las decisiones conectan dos vidas. Juega en turco o inglés desde el navegador del móvil o del ordenador, sin cuenta. Una partida completa incluye 34 decisiones. La historia se ramifica y el menú Recuerdos permite volver a decisiones anteriores. El progreso se guarda en el navegador y puedes continuar sin conexión.",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "Pantalla de inicio de HATIRLA con un barco de papel en un lago iluminado por la luna.",
     },
     react: {
       title: "Sitio React · proyecto personal",
@@ -163,7 +163,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim, alleiniger Schöpfer und Entwickler. Dieses unabhängige persönliche Projekt erzählt kostenlos eine interaktive Geschichte rund um den İznik-See, in der Entscheidungen zwei Leben verbinden. Das Spiel läuft auf Türkisch oder Englisch im mobilen Browser oder am Desktop und braucht kein Konto. Ein vollständiger Durchlauf umfasst 34 Entscheidungen. Die Handlung verzweigt sich, und im Menü Erinnerungen kannst du frühere Entscheidungen erneut treffen. Der Browser speichert den Fortschritt, sodass du offline weiterspielen kannst.",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "Titelbildschirm von HATIRLA mit einem Papierboot auf einem See im Mondlicht.",
     },
     react: {
       title: "React-Website · persönliches Projekt",
@@ -195,7 +195,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim, unico creatore e sviluppatore. Questo progetto personale e indipendente è una storia interattiva gratuita ambientata attorno al lago di İznik, dove le scelte collegano due vite. Puoi giocare in turco o in inglese, senza account, dal browser su dispositivi mobili o computer. Una partita completa comprende 34 scelte. La storia si ramifica e il menu Ricordi permette di tornare alle scelte precedenti. Il browser salva i progressi e puoi continuare offline.",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "Schermata iniziale di HATIRLA con una barchetta di carta su un lago al chiaro di luna.",
     },
     react: {
       title: "Sito React · progetto personale",
@@ -227,7 +227,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim هو صانع اللعبة ومطوّرها الوحيد. هذا المشروع الشخصي المستقل قصة تفاعلية مجانية تدور حول بحيرة إزنيق، حيث تربط القرارات بين حياتين. يمكنك اللعب بالتركية أو الإنجليزية دون حساب من متصفح الهاتف أو الكمبيوتر. تتضمن الجولة الكاملة 34 خيارًا. تتفرع القصة، ويمكنك الرجوع إلى اختيارات سابقة من قائمة الذكريات. يُحفظ التقدم في المتصفح ويمكنك المتابعة دون اتصال.",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "شاشة بداية HATIRLA وفيها قارب ورقي يطفو على بحيرة يضيئها القمر.",
     },
     react: {
       title: "موقع React · مشروع شخصي",
@@ -259,7 +259,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim が一人で制作・開発した個人の独立プロジェクトです。イズニク湖の周辺を舞台に、選択が二つの人生を結ぶ無料のインタラクティブストーリーです。アカウントは不要で、スマートフォンやパソコンのブラウザーからトルコ語または英語で遊べます。1回のプレイには34の選択があります。物語は選択で分岐し、思い出メニューから以前の選択に戻れます。進行状況はブラウザーに保存され、オフラインでも続きを遊べます。",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "月明かりに照らされた湖に紙の舟が浮かぶ、HATIRLAのタイトル画面。",
     },
     react: {
       title: "React サイト・個人開発",
@@ -291,7 +291,7 @@ export const projectCopy: Record<Locale, Record<ProjectId, ProjectCopy>> = {
       title: hatirlaTitle,
       summary: "İlker Sevim 是唯一的创作者和开发者。这是一个独立个人项目，一款免费的互动故事游戏。故事发生在伊兹尼克湖周边，玩家的选择将两段人生联系起来。无需注册，可在手机或电脑浏览器上用土耳其语或英语游玩。每次完整游玩包含 34 次选择。故事会随选择分支，你可以通过回忆菜单返回之前的选择。进度保存在浏览器中，支持离线继续。",
       demoPath: '',
-      imageAlt: '',
+      imageAlt: "HATIRLA 的标题画面，一只纸船漂浮在月光下的湖面上。",
     },
     react: {
       title: "React 网站 · 个人项目",

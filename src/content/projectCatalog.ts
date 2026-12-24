@@ -87,6 +87,7 @@ const catalog: Record<
   },
   hatirla: {
     tags: ['Flutter Web', 'Dart', 'BLoC / Cubit', 'Firebase Hosting'],
+    image: { src: 'projects/hatirla-cover.webp', width: 640, height: 1058 },
     demo: hatirla,
     demoLabel: 'play',
     stores: [
