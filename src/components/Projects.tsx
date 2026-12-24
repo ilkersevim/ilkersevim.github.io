@@ -115,15 +115,16 @@ export function Projects() {
                         {project.actions.demo.label}
                       </ExternalLink>
                     ) : null}
-                    {project.actions.store ? (
+                    {project.actions.stores.map((store) => (
                       <ExternalLink
-                        href={project.actions.store.href}
+                        key={store.href}
+                        href={store.href}
                         className="btn btn--outline"
-                        label={t.a11y.projectLink(project.title, project.actions.store.label)}
+                        label={t.a11y.projectLink(project.title, store.label)}
                       >
-                        {project.actions.store.label}
+                        {store.label}
                       </ExternalLink>
-                    ) : null}
+                    ))}
                     {project.actions.github ? (
                       <ExternalLink
                         href={project.actions.github}

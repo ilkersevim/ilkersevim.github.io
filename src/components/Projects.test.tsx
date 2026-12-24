@@ -29,7 +29,7 @@ describe('Projects', () => {
         .getAllByRole('link')
         .filter((link) => !details?.contains(link))
       const screenshot = within(card).queryByRole('button')
-      const actionLimit = project.id === 'hatirla' ? 4 : 3
+      const actionLimit = project.id === 'hatirla' ? 5 : 3
       expect(visibleLinks.length + Number(Boolean(screenshot))).toBeLessThanOrEqual(actionLimit)
     }
   })
@@ -47,20 +47,25 @@ describe('Projects', () => {
     expect(card.getByText(work.play)).toHaveAttribute('href', 'https://hatirla-game.web.app/')
     expect(card.getByText(work.links.gameAbout)).toHaveAttribute('href', `https://hatirla-game.web.app/${aboutPath}`)
     expect(card.getByText(`${work.links.liveVersion} · 0.1.24+25`)).toHaveAttribute('href', 'https://hatirla-game.web.app/version.json')
-    expect(card.getAllByRole('link')).toHaveLength(4)
+    expect(card.getAllByRole('link')).toHaveLength(5)
   })
 
-  it.each(LOCALES)('puts Google Play beside the browser action in %s', (locale) => {
+  it.each(LOCALES)('puts both stores beside the browser action in %s', (locale) => {
     localStorage.setItem(LOCALE_STORAGE_KEY, locale)
     renderWithProviders(createElement(Projects))
     const card = within(screen.getByRole('article', { name: 'HATIRLA · Kâğıttan Hayatlar' }))
     const browser = card.getByText(getMessages(locale).work.play)
-    const store = card.getByRole('link', { name: /Google Play/ })
-    expect(store).toHaveAttribute('href', 'https://play.google.com/store/apps/details?id=com.ilkersevim.hatirla')
-    expect(store).toHaveClass('btn', 'btn--outline')
-    expect(store).toHaveAttribute('target', '_blank')
-    expect(store).toHaveAttribute('rel', 'noopener noreferrer')
-    expect(browser.nextElementSibling).toBe(store)
+    const googlePlay = card.getByRole('link', { name: /Google Play/ })
+    const uptodown = card.getByRole('link', { name: /Uptodown/ })
+    expect(googlePlay).toHaveAttribute('href', 'https://play.google.com/store/apps/details?id=com.ilkersevim.hatirla')
+    expect(uptodown).toHaveAttribute('href', 'https://hatirla-ka-ttan-hayatlar.en.uptodown.com/android')
+    for (const store of [googlePlay, uptodown]) {
+      expect(store).toHaveClass('btn', 'btn--outline')
+      expect(store).toHaveAttribute('target', '_blank')
+      expect(store).toHaveAttribute('rel', 'noopener noreferrer')
+    }
+    expect(browser.nextElementSibling).toBe(googlePlay)
+    expect(googlePlay.nextElementSibling).toBe(uptodown)
     expect(card.queryByText('GitHub')).toBeNull()
   })
 
