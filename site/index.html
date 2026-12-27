@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Senior Mobile Engineer with 10+ years in mobile development, focused on Flutter, native iOS and mobile architecture. Based in Istanbul, open to remote roles."
+    />
+    <meta name="author" content="İlker Sevim" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      ;(function () {
+        try {
+          var key = 'theme'
+          var stored = localStorage.getItem(key)
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+          document.documentElement.setAttribute('data-theme', theme)
+          document.documentElement.style.colorScheme = theme
+          var meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) {
+            meta.setAttribute(
+              'content',
+              theme === 'dark' ? '#0c1a20' : '#ffffff',
+            )
+          }
+        } catch (e) {}
+      })()
+    </script>
+    <script>
+      ;(function () {
+        try {
+          var allowed = {
+            en: 1,
+            tr: 1,
+            fr: 1,
+            es: 1,
+            de: 1,
+            it: 1,
+            ar: 1,
+            ja: 1,
+            zh: 1,
+          }
+          var key = 'locale'
+          var stored = localStorage.getItem(key)
+          var locale = Object.prototype.hasOwnProperty.call(allowed, stored)
+            ? stored
+            : null
+          if (!locale) {
+            var languages =
+              navigator.languages && navigator.languages.length
+                ? navigator.languages
+                : [navigator.language || '']
+            for (var i = 0; i < languages.length; i++) {
+              var primary = String(languages[i] || '')
+                .toLowerCase()
+                .split('-')[0]
+              if (allowed[primary]) {
+                locale = primary
+                break
+              }
+            }
+          }
+          if (!locale) locale = 'en'
+          document.documentElement.lang = locale
+          document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr'
+        } catch (e) {}
+      })()
+    </script>
+    <meta name="robots" content="index, follow" />
+    <link rel="me" href="https://github.com/redjadet" />
+    <link rel="me" href="https://www.linkedin.com/in/ilker-sevim-95020820/" />
+    <link
+      rel="canonical"
+      href="https://ilkersevim.github.io/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="İlker Sevim" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:url"
+      content="https://ilkersevim.github.io/"
+    />
+    <meta
+      property="og:title"
+      content="İlker Sevim | Senior Mobile Engineer – Flutter, iOS &amp; Qt"
+    />
+    <meta
+      property="og:description"
+      content="Senior Mobile Engineer with 10+ years in mobile development, focused on Flutter, native iOS and mobile architecture. Based in Istanbul, open to remote roles."
+    />
+    <meta
+      property="og:image"
+      content="https://ilkersevim.github.io/og.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="İlker Sevim | Senior Mobile Engineer – Flutter, iOS &amp; Qt"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="İlker Sevim | Senior Mobile Engineer – Flutter, iOS &amp; Qt"
+    />
+    <meta
+      name="twitter:description"
+      content="Senior Mobile Engineer with 10+ years in mobile development, focused on Flutter, native iOS and mobile architecture. Based in Istanbul, open to remote roles."
+    />
+    <meta
+      name="twitter:image"
+      content="https://ilkersevim.github.io/og.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="İlker Sevim | Senior Mobile Engineer – Flutter, iOS &amp; Qt"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/ilker-sevim.jpg"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <title>İlker Sevim | Senior Mobile Engineer – Flutter, iOS &amp; Qt</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "İlker Sevim",
+        "url": "https://ilkersevim.github.io/",
+        "jobTitle": "Senior Mobile Engineer | Flutter & Native iOS",
+        "description": "Senior Mobile Engineer with 10+ years in mobile development, focused on Flutter, native iOS and mobile architecture. Based in Istanbul, open to remote roles.",
+        "email": "ilkersevim2007@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Istanbul",
+          "addressCountry": "TR"
+        },
+        "image": "https://ilkersevim.github.io/ilker-sevim.jpg",
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "Senior Mobile Engineer",
+          "occupationLocation": { "@type": "Country", "name": "Türkiye" },
+          "skills": "Flutter, Dart, Swift, Objective-C, Qt/QML, mobile architecture"
+        },
+        "knowsAbout": [
+          "Flutter",
+          "Dart",
+          "iOS development",
+          "Swift",
+          "UIKit",
+          "Objective-C",
+          "Qt/QML",
+          "WebRTC",
+          "BLoC and Clean Architecture",
+          "Mobile application architecture"
+        ],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Işık University" },
+          { "@type": "CollegeOrUniversity", "name": "Maltepe University" }
+        ],
+        "sameAs": [
+          "https://github.com/redjadet",
+          "https://www.linkedin.com/in/ilker-sevim-95020820/"
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-owV6htPe.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-uhK80LSN.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main
+        style="
+          max-width: 40rem;
+          margin: 2rem auto;
+          padding: 0 1rem;
+          font-family: system-ui, sans-serif;
+          line-height: 1.5;
+          color: #102f3b;
+          background: #ffffff;
+        "
+      >
+        <h1>İlker Sevim</h1>
+        <p>
+          Senior Mobile Engineer | Flutter &amp; Native iOS.
+          I help teams decide when sharing code speeds up delivery and when
+          native features are worth the extra work. I bring 10+ years in mobile
+          engineering, from payments to secure communications.
+        </p>
+        <p>
+          Based in Istanbul, Türkiye (UTC+3). Available for remote, hybrid and
+          contract opportunities.
+        </p>
+        <p>
+          <a href="/cv/ilker-sevim-flutter.pdf" download>Download Flutter CV (English, PDF)</a>
+          · <a href="/cv/ilker-sevim-ios.pdf" download>Download iOS CV (English, PDF)</a>
+        </p>
+        <p>
+          <a href="mailto:ilkersevim2007@gmail.com">Email</a>
+          ·
+          <a href="https://github.com/redjadet">GitHub</a>
+          ·
+          <a href="https://www.linkedin.com/in/ilker-sevim-95020820/"
+            >LinkedIn</a
+          >
+        </p>
+      </main>
+    </noscript>
+  </body>
+</html>
